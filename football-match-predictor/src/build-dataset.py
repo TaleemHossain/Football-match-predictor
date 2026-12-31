@@ -149,117 +149,145 @@ def calculate_team_stats(history):
 # 4. BUILD FEATURES
 # ==================================================
 
+
 def build_features(matches):
 
-    # Independent histories for each team in each league.
+    # Store the last five matches for every team.
     histories = defaultdict(lambda: deque(maxlen=WINDOW))
 
     dataset = []
 
-    for _, match in matches.iterrows():
+    # Sort matches chronologically.
+    matches = matches.sort_values(
+        ["competition_id", "match_date", "match_id"]
+    )
 
-        competition_id = match["competition_id"]
+    # Process each competition and calendar date separately.
+    daily_groups = matches.groupby(
+        ["competition_id", "match_date"],
+        sort=True
+    )
 
-        home_key = (competition_id, match["home_team_id"])
-        away_key = (competition_id, match["away_team_id"])
+    for (competition_id, match_date), day_matches in daily_groups:
 
-        home_history = histories[home_key]
-        away_history = histories[away_key]
+        # Store updates temporarily.
+        # No history is changed until the entire date is processed.
+        pending_updates = []
 
-        # Create features only when both teams have five
-        # previous matches available.
+        for _, match in day_matches.iterrows():
 
-        if (
-            len(home_history) == WINDOW
-            and len(away_history) == WINDOW
-        ):
+            home_key = (
+                competition_id,
+                match["home_team_id"]
+            )
 
-            home_stats = calculate_team_stats(home_history)
-            away_stats = calculate_team_stats(away_history)
+            away_key = (
+                competition_id,
+                match["away_team_id"]
+            )
 
-            features = {}
+            home_history = histories[home_key]
+            away_history = histories[away_key]
 
-            for metric, value in home_stats.items():
-                features[f"home_{metric}"] = value
+            # Generate features only when both teams have five previous matches.
+            if (
+                len(home_history) == WINDOW
+                and len(away_history) == WINDOW
+            ):
 
-            for metric, value in away_stats.items():
-                features[f"away_{metric}"] = value
+                home_stats = calculate_team_stats(home_history)
+                away_stats = calculate_team_stats(away_history)
 
-            # Relative team strengths.
-            metrics = [
-                "win_rate",
-                "points_per_game",
-                "avg_goals_for",
-                "avg_goals_against",
-                "avg_goal_difference"
-            ]
+                features = {}
 
-            for metric in metrics:
+                # Home team features.
+                for metric, value in home_stats.items():
+                    features[f"home_{metric}"] = value
 
-                features[f"{metric}_difference"] = (
-                    home_stats[metric] - away_stats[metric]
-                )
+                # Away team features.
+                for metric, value in away_stats.items():
+                    features[f"away_{metric}"] = value
 
-            # Determine target class.
+                # Difference between team performances.
+                metrics = [
+                    "win_rate",
+                    "points_per_game",
+                    "avg_goals_for",
+                    "avg_goals_against",
+                    "avg_goal_difference"
+                ]
+
+                for metric in metrics:
+                    features[f"{metric}_difference"] = (
+                        home_stats[metric] - away_stats[metric]
+                    )
+
+                # Determine actual match outcome.
+                home_score = match["home_score"]
+                away_score = match["away_score"]
+
+                if home_score > away_score:
+                    result = "Home Win"
+
+                elif home_score < away_score:
+                    result = "Away Win"
+
+                else:
+                    result = "Draw"
+
+                # Construct one training sample.
+                row = {
+                    "match_id": match["match_id"],
+                    "match_date": match["match_date"],
+                    "competition": match["competition"],
+                    "home_team": match["home_team"],
+                    "away_team": match["away_team"],
+                    "home_score": home_score,
+                    "away_score": away_score,
+                    **features,
+                    "result": result
+                }
+
+                dataset.append(row)
+
+            # Calculate points for updating future histories.
             home_score = match["home_score"]
             away_score = match["away_score"]
 
             if home_score > away_score:
-                result = "Home Win"
+                home_points, away_points = 3, 0
 
             elif home_score < away_score:
-                result = "Away Win"
+                home_points, away_points = 0, 3
 
             else:
-                result = "Draw"
+                home_points, away_points = 1, 1
 
-            row = {
-                "match_id": match["match_id"],
-                "match_date": match["match_date"],
-                "competition": match["competition"],
+            # Queue the updates instead of applying immediately.
+            pending_updates.append((
+                home_key,
+                {
+                    "points": home_points,
+                    "goals_for": home_score,
+                    "goals_against": away_score
+                }
+            ))
 
-                "home_team": match["home_team"],
-                "away_team": match["away_team"],
+            pending_updates.append((
+                away_key,
+                {
+                    "points": away_points,
+                    "goals_for": away_score,
+                    "goals_against": home_score
+                }
+            ))
 
-                "home_score": home_score,
-                "away_score": away_score,
-
-                **features,
-
-                "result": result
-            }
-
-            dataset.append(row)
-
-        # IMPORTANT:
-        # Update history AFTER feature generation.
-        # This match cannot influence its own prediction.
-
-        home_score = match["home_score"]
-        away_score = match["away_score"]
-
-        if home_score > away_score:
-            home_points, away_points = 3, 0
-
-        elif home_score < away_score:
-            home_points, away_points = 0, 3
-
-        else:
-            home_points, away_points = 1, 1
-
-        home_history.append({
-            "points": home_points,
-            "goals_for": home_score,
-            "goals_against": away_score
-        })
-
-        away_history.append({
-            "points": away_points,
-            "goals_for": away_score,
-            "goals_against": home_score
-        })
+        # Update all histories AFTER processing the entire date.
+        for team_key, record in pending_updates:
+            histories[team_key].append(record)
 
     return pd.DataFrame(dataset)
+
 
 
 # ==================================================
