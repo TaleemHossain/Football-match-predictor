@@ -1,0 +1,1141 @@
+match_id,competition,match_date,home_team,away_team,event_available,lineup_available,both_available
+3825739,La Liga,2016-01-17,Real Madrid,Sporting Gijón,True,True,True
+3825848,La Liga,2015-09-23,Levante UD,Eibar,True,True,True
+3825895,La Liga,2015-09-23,Las Palmas,Sevilla,True,True,True
+3825894,La Liga,2016-05-01,RC Deportivo La Coruña,Getafe,True,True,True
+3825855,La Liga,2016-05-02,Málaga,Levante UD,True,True,True
+3825908,La Liga,2016-05-15,Espanyol,Eibar,True,True,True
+3825883,La Liga,2016-05-15,Málaga,Las Palmas,True,True,True
+3825900,La Liga,2016-05-15,Sporting Gijón,Villarreal,True,True,True
+3825902,La Liga,2016-05-15,Rayo Vallecano,Levante UD,True,True,True
+3825876,La Liga,2016-05-15,Real Betis,Getafe,True,True,True
+3825846,La Liga,2016-05-14,RC Deportivo La Coruña,Real Madrid,True,True,True
+3825869,La Liga,2016-05-14,Athletic Club,Sevilla,True,True,True
+3825882,La Liga,2016-05-14,Atlético Madrid,Celta Vigo,True,True,True
+3825849,La Liga,2016-05-13,Valencia,Real Sociedad,True,True,True
+3825860,La Liga,2016-05-08,Levante UD,Atlético Madrid,True,True,True
+3825847,La Liga,2016-04-23,Eibar,RC Deportivo La Coruña,True,True,True
+3825817,La Liga,2016-03-18,Getafe,Eibar,True,True,True
+3825778,La Liga,2016-02-20,Real Betis,Sporting Gijón,True,True,True
+3825777,La Liga,2016-02-19,Levante UD,Getafe,True,True,True
+3825740,La Liga,2016-01-18,Eibar,Granada,True,True,True
+3825875,La Liga,2016-04-24,Villarreal,Real Sociedad,True,True,True
+3825884,La Liga,2016-04-24,Sevilla,Real Betis,True,True,True
+3825842,La Liga,2016-04-24,Levante UD,Athletic Club,True,True,True
+3825890,La Liga,2016-04-23,Atlético Madrid,Málaga,True,True,True
+3825871,La Liga,2016-04-22,Las Palmas,Espanyol,True,True,True
+3825896,La Liga,2016-04-21,Granada,Levante UD,True,True,True
+3825841,La Liga,2016-04-21,Real Sociedad,Getafe,True,True,True
+3825843,La Liga,2016-04-20,Málaga,Rayo Vallecano,True,True,True
+3825839,La Liga,2016-04-20,Sporting Gijón,Sevilla,True,True,True
+3825838,La Liga,2016-04-20,Athletic Club,Atlético Madrid,True,True,True
+3825840,La Liga,2016-04-20,Valencia,Eibar,True,True,True
+3825837,La Liga,2016-04-19,Real Betis,Las Palmas,True,True,True
+3825836,La Liga,2016-04-17,Rayo Vallecano,Villarreal,True,True,True
+3825835,La Liga,2016-04-17,Málaga,Athletic Club,True,True,True
+3825834,La Liga,2016-04-17,Atlético Madrid,Granada,True,True,True
+3825906,La Liga,2016-04-17,Sevilla,RC Deportivo La Coruña,True,True,True
+3825897,La Liga,2016-04-16,Eibar,Real Sociedad,True,True,True
+3825889,La Liga,2016-04-16,Celta Vigo,Real Betis,True,True,True
+3825833,La Liga,2016-04-16,Getafe,Real Madrid,True,True,True
+3825857,La Liga,2016-04-15,Levante UD,Espanyol,True,True,True
+3825863,La Liga,2016-04-11,RC Deportivo La Coruña,Las Palmas,True,True,True
+3825829,La Liga,2016-04-10,Athletic Club,Rayo Vallecano,True,True,True
+3825830,La Liga,2016-04-10,Villarreal,Getafe,True,True,True
+3825832,La Liga,2016-04-10,Sporting Gijón,Celta Vigo,True,True,True
+3825831,La Liga,2016-04-10,Valencia,Sevilla,True,True,True
+3825828,La Liga,2016-04-09,Espanyol,Atlético Madrid,True,True,True
+3825827,La Liga,2016-04-09,Real Betis,Levante UD,True,True,True
+3825826,La Liga,2016-04-08,Granada,Málaga,True,True,True
+3825825,La Liga,2016-04-04,Levante UD,Sporting Gijón,True,True,True
+3825824,La Liga,2016-04-03,Eibar,Villarreal,True,True,True
+3825823,La Liga,2016-04-03,Sevilla,Real Sociedad,True,True,True
+3825905,La Liga,2016-04-03,Málaga,Espanyol,True,True,True
+3825822,La Liga,2016-04-02,Las Palmas,Valencia,True,True,True
+3825821,La Liga,2016-03-20,Espanyol,Athletic Club,True,True,True
+3825820,La Liga,2016-03-20,Real Madrid,Sevilla,True,True,True
+3825819,La Liga,2016-03-20,Valencia,Celta Vigo,True,True,True
+3825818,La Liga,2016-03-19,Real Sociedad,Las Palmas,True,True,True
+3825887,La Liga,2016-03-19,Granada,Rayo Vallecano,True,True,True
+3825907,La Liga,2016-03-19,Sporting Gijón,Atlético Madrid,True,True,True
+3825903,La Liga,2016-03-19,Real Betis,Málaga,True,True,True
+3825816,La Liga,2016-03-13,Sevilla,Villarreal,True,True,True
+3825815,La Liga,2016-03-13,Levante UD,Valencia,True,True,True
+3825858,La Liga,2016-03-12,Rayo Vallecano,Eibar,True,True,True
+3825813,La Liga,2016-03-12,Atlético Madrid,RC Deportivo La Coruña,True,True,True
+3825814,La Liga,2016-03-12,Celta Vigo,Real Sociedad,True,True,True
+3825812,La Liga,2016-03-11,Málaga,Sporting Gijón,True,True,True
+3825811,La Liga,2016-03-07,Espanyol,Rayo Vallecano,True,True,True
+3825807,La Liga,2016-03-06,Valencia,Atlético Madrid,True,True,True
+3825809,La Liga,2016-03-06,Real Betis,Granada,True,True,True
+3825810,La Liga,2016-03-06,Real Sociedad,Levante UD,True,True,True
+3825808,La Liga,2016-03-06,Sporting Gijón,Athletic Club,True,True,True
+3825804,La Liga,2016-03-05,RC Deportivo La Coruña,Málaga,True,True,True
+3825867,La Liga,2016-03-05,Getafe,Sevilla,True,True,True
+3825805,La Liga,2016-03-05,Villarreal,Las Palmas,True,True,True
+3825784,La Liga,2016-02-21,Atlético Madrid,Villarreal,True,True,True
+3825782,La Liga,2016-02-21,Granada,Valencia,True,True,True
+3825757,La Liga,2016-01-31,Real Madrid,Espanyol,True,True,True
+3825641,La Liga,2015-10-26,Athletic Club,Sporting Gijón,True,True,True
+3825803,La Liga,2016-03-03,Granada,Sporting Gijón,True,True,True
+3825800,La Liga,2016-03-02,Celta Vigo,Villarreal,True,True,True
+3825801,La Liga,2016-03-02,Sevilla,Eibar,True,True,True
+3825799,La Liga,2016-03-02,Málaga,Valencia,True,True,True
+3825797,La Liga,2016-03-02,Athletic Club,RC Deportivo La Coruña,True,True,True
+3825798,La Liga,2016-03-02,Levante UD,Real Madrid,True,True,True
+3825796,La Liga,2016-03-01,Las Palmas,Getafe,True,True,True
+3825795,La Liga,2016-03-01,Atlético Madrid,Real Sociedad,True,True,True
+3825793,La Liga,2016-02-28,Valencia,Athletic Club,True,True,True
+3825792,La Liga,2016-02-28,RC Deportivo La Coruña,Granada,True,True,True
+3825794,La Liga,2016-02-28,Villarreal,Levante UD,True,True,True
+3825788,La Liga,2016-02-27,Getafe,Celta Vigo,True,True,True
+3825791,La Liga,2016-02-27,Real Betis,Rayo Vallecano,True,True,True
+3825790,La Liga,2016-02-27,Sporting Gijón,Espanyol,True,True,True
+3825787,La Liga,2016-02-27,Real Madrid,Atlético Madrid,True,True,True
+3825789,La Liga,2016-02-27,Real Sociedad,Málaga,True,True,True
+3825786,La Liga,2016-02-26,Eibar,Las Palmas,True,True,True
+3825781,La Liga,2016-02-21,Rayo Vallecano,Sevilla,True,True,True
+3825785,La Liga,2016-02-21,Málaga,Real Madrid,True,True,True
+3825783,La Liga,2016-02-21,Athletic Club,Real Sociedad,True,True,True
+3825780,La Liga,2016-02-20,Espanyol,RC Deportivo La Coruña,True,True,True
+3825779,La Liga,2016-02-20,Celta Vigo,Eibar,True,True,True
+3825773,La Liga,2016-02-14,Eibar,Levante UD,True,True,True
+3825776,La Liga,2016-02-14,Sevilla,Las Palmas,True,True,True
+3825775,La Liga,2016-02-14,Real Sociedad,Granada,True,True,True
+3825769,La Liga,2016-02-13,Villarreal,Málaga,True,True,True
+3825770,La Liga,2016-02-13,Real Madrid,Athletic Club,True,True,True
+3825768,La Liga,2016-02-12,Sporting Gijón,Rayo Vallecano,True,True,True
+3825736,La Liga,2016-01-17,Valencia,Rayo Vallecano,True,True,True
+3825731,La Liga,2016-01-10,Las Palmas,Málaga,True,True,True
+3825685,La Liga,2015-12-06,Sporting Gijón,Las Palmas,True,True,True
+3825678,La Liga,2015-11-29,Eibar,Real Madrid,True,True,True
+3825643,La Liga,2015-10-31,Real Madrid,Las Palmas,True,True,True
+3825642,La Liga,2015-10-30,RC Deportivo La Coruña,Atlético Madrid,True,True,True
+3825638,La Liga,2015-10-25,Atlético Madrid,Valencia,True,True,True
+3825614,La Liga,2015-10-03,Granada,RC Deportivo La Coruña,True,True,True
+3825612,La Liga,2015-09-27,Getafe,Levante UD,True,True,True
+3825607,La Liga,2015-09-26,Villarreal,Atlético Madrid,True,True,True
+3825595,La Liga,2015-09-20,Villarreal,Athletic Club,True,True,True
+3825579,La Liga,2015-08-30,Sevilla,Atlético Madrid,True,True,True
+3825572,La Liga,2015-08-29,Real Madrid,Real Betis,True,True,True
+3825774,La Liga,2016-02-14,Getafe,Atlético Madrid,True,True,True
+3825772,La Liga,2016-02-13,Valencia,Espanyol,True,True,True
+3825771,La Liga,2016-02-13,RC Deportivo La Coruña,Real Betis,True,True,True
+3825767,La Liga,2016-02-08,Espanyol,Real Sociedad,True,True,True
+3825706,La Liga,2015-12-30,Celta Vigo,Athletic Club,True,True,True
+3825712,La Liga,2015-12-30,Getafe,RC Deportivo La Coruña,True,True,True
+3825708,La Liga,2015-12-30,Levante UD,Málaga,True,True,True
+3825707,La Liga,2015-12-30,Las Palmas,Granada,True,True,True
+3825705,La Liga,2015-12-30,Eibar,Sporting Gijón,True,True,True
+3825711,La Liga,2015-12-30,Rayo Vallecano,Atlético Madrid,True,True,True
+3825703,La Liga,2015-12-20,Athletic Club,Levante UD,True,True,True
+3825700,La Liga,2015-12-20,Real Madrid,Rayo Vallecano,True,True,True
+3825701,La Liga,2015-12-20,Málaga,Atlético Madrid,True,True,True
+3825702,La Liga,2015-12-20,Real Sociedad,Villarreal,True,True,True
+3825704,La Liga,2015-12-20,Granada,Celta Vigo,True,True,True
+3825891,La Liga,2015-12-19,Espanyol,Las Palmas,True,True,True
+3825699,La Liga,2015-12-19,Real Betis,Sevilla,True,True,True
+3825697,La Liga,2015-12-19,Valencia,Getafe,True,True,True
+3825698,La Liga,2015-12-19,RC Deportivo La Coruña,Eibar,True,True,True
+3825694,La Liga,2015-12-13,Eibar,Valencia,True,True,True
+3825693,La Liga,2015-12-13,Atlético Madrid,Athletic Club,True,True,True
+3825696,La Liga,2015-12-13,Rayo Vallecano,Málaga,True,True,True
+3825695,La Liga,2015-12-13,Villarreal,Real Madrid,True,True,True
+3825689,La Liga,2015-12-12,Celta Vigo,Espanyol,True,True,True
+3825690,La Liga,2015-12-12,Las Palmas,Real Betis,True,True,True
+3825692,La Liga,2015-12-12,Sevilla,Sporting Gijón,True,True,True
+3825691,La Liga,2015-12-12,Levante UD,Granada,True,True,True
+3825688,La Liga,2015-12-11,Getafe,Real Sociedad,True,True,True
+3825687,La Liga,2015-12-07,Espanyol,Levante UD,True,True,True
+3825683,La Liga,2015-12-06,Real Sociedad,Eibar,True,True,True
+3825686,La Liga,2015-12-06,Athletic Club,Málaga,True,True,True
+3825684,La Liga,2015-12-06,Villarreal,Rayo Vallecano,True,True,True
+3825681,La Liga,2015-12-05,Real Madrid,Getafe,True,True,True
+3825682,La Liga,2015-12-05,Granada,Atlético Madrid,True,True,True
+3825680,La Liga,2015-12-05,RC Deportivo La Coruña,Sevilla,True,True,True
+3825677,La Liga,2015-11-29,Sevilla,Valencia,True,True,True
+3825675,La Liga,2015-11-29,Rayo Vallecano,Athletic Club,True,True,True
+3825676,La Liga,2015-11-29,Getafe,Villarreal,True,True,True
+3825674,La Liga,2015-11-28,Atlético Madrid,Espanyol,True,True,True
+3825673,La Liga,2015-11-28,Las Palmas,RC Deportivo La Coruña,True,True,True
+3825671,La Liga,2015-11-28,Celta Vigo,Sporting Gijón,True,True,True
+3825672,La Liga,2015-11-28,Málaga,Granada,True,True,True
+3825670,La Liga,2015-11-27,Levante UD,Real Betis,True,True,True
+3825669,La Liga,2015-11-23,Getafe,Rayo Vallecano,True,True,True
+3825668,La Liga,2015-11-22,Sporting Gijón,Levante UD,True,True,True
+3825666,La Liga,2015-11-22,Real Betis,Atlético Madrid,True,True,True
+3825665,La Liga,2015-11-22,Granada,Athletic Club,True,True,True
+3825667,La Liga,2015-11-22,Villarreal,Eibar,True,True,True
+3825664,La Liga,2015-11-21,Real Sociedad,Sevilla,True,True,True
+3825662,La Liga,2015-11-21,RC Deportivo La Coruña,Celta Vigo,True,True,True
+3825888,La Liga,2015-11-21,Valencia,Las Palmas,True,True,True
+3825663,La Liga,2015-11-21,Espanyol,Málaga,True,True,True
+3825659,La Liga,2015-11-08,Athletic Club,Espanyol,True,True,True
+3825658,La Liga,2015-11-08,Atlético Madrid,Sporting Gijón,True,True,True
+3825660,La Liga,2015-11-08,Barcelona,Villarreal,True,True,True
+3825661,La Liga,2015-11-08,Sevilla,Real Madrid,True,True,True
+3825656,La Liga,2015-11-07,Levante UD,RC Deportivo La Coruña,True,True,True
+3825657,La Liga,2015-11-07,Málaga,Real Betis,True,True,True
+3825652,La Liga,2015-11-06,Las Palmas,Real Sociedad,True,True,True
+3825623,La Liga,2015-10-17,Valencia,Málaga,True,True,True
+3825626,La Liga,2015-10-17,Real Betis,Espanyol,True,True,True
+3825616,La Liga,2015-10-03,Málaga,Real Sociedad,True,True,True
+3825608,La Liga,2015-09-26,Eibar,Celta Vigo,True,True,True
+3825601,La Liga,2015-09-23,Rayo Vallecano,Sporting Gijón,True,True,True
+3825899,La Liga,2016-04-24,Getafe,Valencia,True,True,True
+3825852,La Liga,2016-04-16,Las Palmas,Sporting Gijón,True,True,True
+3825647,La Liga,2015-10-31,Valencia,Levante UD,True,True,True
+3825637,La Liga,2015-10-25,Barcelona,Eibar,True,True,True
+3825628,La Liga,2015-10-18,Getafe,Las Palmas,True,True,True
+3825619,La Liga,2015-10-04,Levante UD,Villarreal,True,True,True
+3825618,La Liga,2015-10-03,Las Palmas,Eibar,True,True,True
+3825611,La Liga,2015-09-27,RC Deportivo La Coruña,Espanyol,True,True,True
+3825609,La Liga,2015-09-27,Real Sociedad,Athletic Club,True,True,True
+3825598,La Liga,2015-09-22,Atlético Madrid,Getafe,True,True,True
+3825584,La Liga,2015-09-13,Granada,Villarreal,True,True,True
+3825570,La Liga,2015-08-24,Granada,Eibar,True,True,True
+3825562,La Liga,2015-08-21,Málaga,Sevilla,True,True,True
+3825904,La Liga,2016-05-08,Eibar,Real Betis,True,True,True
+3825901,La Liga,2016-05-08,Real Madrid,Valencia,True,True,True
+3825898,La Liga,2016-04-02,Celta Vigo,RC Deportivo La Coruña,True,True,True
+3825893,La Liga,2016-04-20,Real Madrid,Villarreal,True,True,True
+3825892,La Liga,2015-09-22,Granada,Real Sociedad,True,True,True
+3825886,La Liga,2016-04-23,Rayo Vallecano,Real Madrid,True,True,True
+3825885,La Liga,2016-04-01,Rayo Vallecano,Getafe,True,True,True
+3825881,La Liga,2016-03-14,Granada,Espanyol,True,True,True
+3825880,La Liga,2016-03-19,RC Deportivo La Coruña,Levante UD,True,True,True
+3825879,La Liga,2016-03-13,Las Palmas,Real Madrid,True,True,True
+3825878,La Liga,2016-04-30,Atlético Madrid,Rayo Vallecano,True,True,True
+3825877,La Liga,2016-04-03,Athletic Club,Granada,True,True,True
+3825874,La Liga,2015-10-24,Sevilla,Getafe,True,True,True
+3825873,La Liga,2016-05-01,Valencia,Villarreal,True,True,True
+3825872,La Liga,2016-04-02,Atlético Madrid,Real Betis,True,True,True
+3825870,La Liga,2016-05-01,Athletic Club,Celta Vigo,True,True,True
+3825868,La Liga,2016-04-25,Celta Vigo,Granada,True,True,True
+3825866,La Liga,2016-05-08,Las Palmas,Athletic Club,True,True,True
+3825865,La Liga,2016-05-08,Getafe,Sporting Gijón,True,True,True
+3825864,La Liga,2016-04-30,Real Sociedad,Real Madrid,True,True,True
+3825862,La Liga,2016-04-19,Espanyol,Celta Vigo,True,True,True
+3825861,La Liga,2016-05-08,Real Sociedad,Rayo Vallecano,True,True,True
+3825859,La Liga,2016-04-30,Granada,Las Palmas,True,True,True
+3825856,La Liga,2016-04-09,Real Madrid,Eibar,True,True,True
+3825854,La Liga,2016-04-29,Sporting Gijón,Eibar,True,True,True
+3825853,La Liga,2016-05-08,Sevilla,Granada,True,True,True
+3825851,La Liga,2016-05-08,Villarreal,RC Deportivo La Coruña,True,True,True
+3825850,La Liga,2016-05-08,Celta Vigo,Málaga,True,True,True
+3825845,La Liga,2016-05-01,Espanyol,Sevilla,True,True,True
+3825844,La Liga,2016-03-13,Athletic Club,Real Betis,True,True,True
+3825806,La Liga,2016-03-05,Real Madrid,Celta Vigo,True,True,True
+3825802,La Liga,2016-03-03,Espanyol,Real Betis,True,True,True
+3825679,La Liga,2015-12-05,Real Betis,Celta Vigo,True,True,True
+3825655,La Liga,2015-11-07,Rayo Vallecano,Granada,True,True,True
+3825654,La Liga,2015-11-07,Celta Vigo,Valencia,True,True,True
+3825653,La Liga,2015-11-07,Eibar,Getafe,True,True,True
+3825651,La Liga,2015-11-01,Espanyol,Granada,True,True,True
+3825650,La Liga,2015-11-01,Real Betis,Athletic Club,True,True,True
+3825649,La Liga,2015-11-01,Sporting Gijón,Málaga,True,True,True
+3825648,La Liga,2015-11-01,Eibar,Rayo Vallecano,True,True,True
+3825765,La Liga,2016-02-07,Celta Vigo,Sevilla,True,True,True
+3825766,La Liga,2016-02-07,Real Betis,Valencia,True,True,True
+3825764,La Liga,2016-02-07,Granada,Real Madrid,True,True,True
+3825760,La Liga,2016-02-06,Atlético Madrid,Eibar,True,True,True
+3825763,La Liga,2016-02-06,Rayo Vallecano,Las Palmas,True,True,True
+3825761,La Liga,2016-02-06,Athletic Club,Villarreal,True,True,True
+3825762,La Liga,2016-02-06,Sporting Gijón,RC Deportivo La Coruña,True,True,True
+3825759,La Liga,2016-02-05,Málaga,Getafe,True,True,True
+3825758,La Liga,2016-02-01,RC Deportivo La Coruña,Rayo Vallecano,True,True,True
+3825756,La Liga,2016-01-31,Sevilla,Levante UD,True,True,True
+3825755,La Liga,2016-01-31,Valencia,Sporting Gijón,True,True,True
+3825754,La Liga,2016-01-31,Las Palmas,Celta Vigo,True,True,True
+3825750,La Liga,2016-01-30,Real Sociedad,Real Betis,True,True,True
+3825752,La Liga,2016-01-30,Eibar,Málaga,True,True,True
+3825751,La Liga,2016-01-30,Getafe,Athletic Club,True,True,True
+3825753,La Liga,2016-01-30,Villarreal,Granada,True,True,True
+3825749,La Liga,2016-01-25,Levante UD,Las Palmas,True,True,True
+3825747,La Liga,2016-01-24,Athletic Club,Eibar,True,True,True
+3825748,La Liga,2016-01-24,Atlético Madrid,Sevilla,True,True,True
+3825745,La Liga,2016-01-24,RC Deportivo La Coruña,Valencia,True,True,True
+3825746,La Liga,2016-01-24,Real Betis,Real Madrid,True,True,True
+3825743,La Liga,2016-01-23,Rayo Vallecano,Celta Vigo,True,True,True
+3825744,La Liga,2016-01-23,Espanyol,Villarreal,True,True,True
+3825742,La Liga,2016-01-23,Granada,Getafe,True,True,True
+3825741,La Liga,2016-01-22,Sporting Gijón,Real Sociedad,True,True,True
+3825738,La Liga,2016-01-17,Las Palmas,Atlético Madrid,True,True,True
+3825737,La Liga,2016-01-17,Getafe,Espanyol,True,True,True
+3825734,La Liga,2016-01-16,Real Sociedad,RC Deportivo La Coruña,True,True,True
+3825733,La Liga,2016-01-16,Sevilla,Málaga,True,True,True
+3825732,La Liga,2016-01-16,Celta Vigo,Levante UD,True,True,True
+3825735,La Liga,2016-01-16,Villarreal,Real Betis,True,True,True
+3825729,La Liga,2016-01-10,Villarreal,Sporting Gijón,True,True,True
+3825728,La Liga,2016-01-10,Celta Vigo,Atlético Madrid,True,True,True
+3825730,La Liga,2016-01-10,Real Sociedad,Valencia,True,True,True
+3825727,La Liga,2016-01-10,Eibar,Espanyol,True,True,True
+3825723,La Liga,2016-01-09,Levante UD,Rayo Vallecano,True,True,True
+3825726,La Liga,2016-01-09,Sevilla,Athletic Club,True,True,True
+3825725,La Liga,2016-01-09,Getafe,Real Betis,True,True,True
+3825724,La Liga,2016-01-09,Real Madrid,RC Deportivo La Coruña,True,True,True
+3825722,La Liga,2016-01-04,Sporting Gijón,Getafe,True,True,True
+3825716,La Liga,2016-01-03,Rayo Vallecano,Real Sociedad,True,True,True
+3825719,La Liga,2016-01-03,Athletic Club,Las Palmas,True,True,True
+3825720,La Liga,2016-01-03,Real Betis,Eibar,True,True,True
+3825717,La Liga,2016-01-03,Granada,Sevilla,True,True,True
+3825721,La Liga,2016-01-03,RC Deportivo La Coruña,Villarreal,True,True,True
+3825718,La Liga,2016-01-03,Valencia,Real Madrid,True,True,True
+3825715,La Liga,2016-01-02,Málaga,Celta Vigo,True,True,True
+3825714,La Liga,2016-01-02,Atlético Madrid,Levante UD,True,True,True
+3825713,La Liga,2015-12-31,Villarreal,Valencia,True,True,True
+3825710,La Liga,2015-12-30,Real Madrid,Real Sociedad,True,True,True
+3825709,La Liga,2015-12-30,Sevilla,Espanyol,True,True,True
+3825646,La Liga,2015-10-31,Villarreal,Sevilla,True,True,True
+3825645,La Liga,2015-10-31,Getafe,Barcelona,True,True,True
+3825644,La Liga,2015-10-31,Real Sociedad,Celta Vigo,True,True,True
+3825640,La Liga,2015-10-25,Levante UD,Real Sociedad,True,True,True
+3825639,La Liga,2015-10-25,Las Palmas,Villarreal,True,True,True
+3825636,La Liga,2015-10-24,Málaga,RC Deportivo La Coruña,True,True,True
+3825635,La Liga,2015-10-24,Celta Vigo,Real Madrid,True,True,True
+3825634,La Liga,2015-10-24,Granada,Real Betis,True,True,True
+3825633,La Liga,2015-10-23,Rayo Vallecano,Espanyol,True,True,True
+3825632,La Liga,2015-10-19,Sporting Gijón,Granada,True,True,True
+3825631,La Liga,2015-10-18,Real Sociedad,Atlético Madrid,True,True,True
+3825630,La Liga,2015-10-18,RC Deportivo La Coruña,Athletic Club,True,True,True
+3825629,La Liga,2015-10-18,Villarreal,Celta Vigo,True,True,True
+3825627,La Liga,2015-10-17,Barcelona,Rayo Vallecano,True,True,True
+3825625,La Liga,2015-10-17,Real Madrid,Levante UD,True,True,True
+3825624,La Liga,2015-10-17,Eibar,Sevilla,True,True,True
+3825622,La Liga,2015-10-04,Athletic Club,Valencia,True,True,True
+3825621,La Liga,2015-10-04,Atlético Madrid,Real Madrid,True,True,True
+3825620,La Liga,2015-10-04,Rayo Vallecano,Real Betis,True,True,True
+3825617,La Liga,2015-10-03,Sevilla,Barcelona,True,True,True
+3825615,La Liga,2015-10-03,Espanyol,Sporting Gijón,True,True,True
+3825613,La Liga,2015-10-02,Celta Vigo,Getafe,True,True,True
+3825610,La Liga,2015-09-27,Sporting Gijón,Real Betis,True,True,True
+3825606,La Liga,2015-09-26,Real Madrid,Málaga,True,True,True
+3825605,La Liga,2015-09-26,Sevilla,Rayo Vallecano,True,True,True
+3825604,La Liga,2015-09-25,Valencia,Granada,True,True,True
+3825603,La Liga,2015-09-24,Real Betis,RC Deportivo La Coruña,True,True,True
+3825602,La Liga,2015-09-23,Athletic Club,Real Madrid,True,True,True
+3825600,La Liga,2015-09-23,Málaga,Villarreal,True,True,True
+3825599,La Liga,2015-09-22,Espanyol,Valencia,True,True,True
+3825597,La Liga,2015-09-20,Las Palmas,Rayo Vallecano,True,True,True
+3825596,La Liga,2015-09-20,RC Deportivo La Coruña,Sporting Gijón,True,True,True
+3825594,La Liga,2015-09-20,Sevilla,Celta Vigo,True,True,True
+3825593,La Liga,2015-09-19,Eibar,Atlético Madrid,True,True,True
+3825592,La Liga,2015-09-19,Real Sociedad,Espanyol,True,True,True
+3825591,La Liga,2015-09-19,Valencia,Real Betis,True,True,True
+3825590,La Liga,2015-09-19,Real Madrid,Granada,True,True,True
+3825589,La Liga,2015-09-18,Getafe,Málaga,True,True,True
+3825588,La Liga,2015-09-14,Rayo Vallecano,RC Deportivo La Coruña,True,True,True
+3825587,La Liga,2015-09-13,Athletic Club,Getafe,True,True,True
+3825586,La Liga,2015-09-13,Málaga,Eibar,True,True,True
+3825585,La Liga,2015-09-13,Celta Vigo,Las Palmas,True,True,True
+3825583,La Liga,2015-09-12,Sporting Gijón,Valencia,True,True,True
+3825582,La Liga,2015-09-12,Real Betis,Real Sociedad,True,True,True
+3825581,La Liga,2015-09-12,Espanyol,Real Madrid,True,True,True
+3825580,La Liga,2015-09-11,Levante UD,Sevilla,True,True,True
+3825578,La Liga,2015-08-30,Eibar,Athletic Club,True,True,True
+3825577,La Liga,2015-08-30,Getafe,Granada,True,True,True
+3825576,La Liga,2015-08-30,Valencia,RC Deportivo La Coruña,True,True,True
+3825575,La Liga,2015-08-30,Las Palmas,Levante UD,True,True,True
+3825574,La Liga,2015-08-29,Celta Vigo,Rayo Vallecano,True,True,True
+3825573,La Liga,2015-08-29,Real Sociedad,Sporting Gijón,True,True,True
+3825571,La Liga,2015-08-28,Villarreal,Espanyol,True,True,True
+3825569,La Liga,2015-08-23,Levante UD,Celta Vigo,True,True,True
+3825568,La Liga,2015-08-23,Real Betis,Villarreal,True,True,True
+3825567,La Liga,2015-08-23,Sporting Gijón,Real Madrid,True,True,True
+3825566,La Liga,2015-08-22,Rayo Vallecano,Valencia,True,True,True
+3825565,La Liga,2015-08-22,Espanyol,Getafe,True,True,True
+3825564,La Liga,2015-08-22,RC Deportivo La Coruña,Real Sociedad,True,True,True
+3825563,La Liga,2015-08-22,Atlético Madrid,Las Palmas,True,True,True
+266498,La Liga,2016-03-12,Barcelona,Getafe,True,True,True
+266986,La Liga,2016-04-30,Real Betis,Barcelona,True,True,True
+267533,La Liga,2016-04-02,Barcelona,Real Madrid,True,True,True
+266310,La Liga,2016-04-20,RC Deportivo La Coruña,Barcelona,True,True,True
+267576,La Liga,2016-01-30,Barcelona,Atlético Madrid,True,True,True
+266653,La Liga,2016-03-03,Rayo Vallecano,Barcelona,True,True,True
+265944,La Liga,2016-04-23,Barcelona,Sporting Gijón,True,True,True
+265894,La Liga,2016-01-23,Málaga,Barcelona,True,True,True
+265958,La Liga,2016-05-08,Barcelona,Espanyol,True,True,True
+267611,La Liga,2015-09-26,Barcelona,Las Palmas,True,True,True
+267422,La Liga,2015-08-29,Barcelona,Málaga,True,True,True
+266236,La Liga,2015-08-23,Athletic Club,Barcelona,True,True,True
+267274,La Liga,2015-12-05,Valencia,Barcelona,True,True,True
+266961,La Liga,2015-12-12,Barcelona,RC Deportivo La Coruña,True,True,True
+266885,La Liga,2015-11-28,Barcelona,Real Sociedad,True,True,True
+266815,La Liga,2016-02-17,Sporting Gijón,Barcelona,True,True,True
+267506,La Liga,2016-05-14,Granada,Barcelona,True,True,True
+266664,La Liga,2016-04-09,Real Sociedad,Barcelona,True,True,True
+266106,La Liga,2016-03-20,Villarreal,Barcelona,True,True,True
+266670,La Liga,2016-01-02,Espanyol,Barcelona,True,True,True
+266149,La Liga,2016-01-17,Barcelona,Athletic Club,True,True,True
+266620,La Liga,2016-01-09,Barcelona,Granada,True,True,True
+266056,La Liga,2016-03-06,Eibar,Barcelona,True,True,True
+267327,La Liga,2015-12-30,Barcelona,Real Betis,True,True,True
+266166,La Liga,2015-09-12,Atlético Madrid,Barcelona,True,True,True
+266160,La Liga,2016-02-07,Levante UD,Barcelona,True,True,True
+265839,La Liga,2016-02-28,Barcelona,Sevilla,True,True,True
+266424,La Liga,2015-11-21,Real Madrid,Barcelona,True,True,True
+266467,La Liga,2015-09-23,Celta Vigo,Barcelona,True,True,True
+267273,La Liga,2016-02-20,Las Palmas,Barcelona,True,True,True
+266490,La Liga,2015-09-20,Barcelona,Levante UD,True,True,True
+266254,La Liga,2016-02-14,Barcelona,Celta Vigo,True,True,True
+266557,La Liga,2016-04-17,Barcelona,Valencia,True,True,True
+3754217,Premier League,2015-09-19,Chelsea,Arsenal,True,True,True
+3754117,Premier League,2015-12-13,Aston Villa,Arsenal,True,True,True
+3754296,Premier League,2015-12-21,Arsenal,Manchester City,True,True,True
+3753983,Premier League,2015-10-31,Swansea City,Arsenal,True,True,True
+3754160,Premier League,2015-12-05,Arsenal,Sunderland,True,True,True
+3754129,Premier League,2015-08-24,Arsenal,Liverpool,True,True,True
+3754309,Premier League,2015-12-26,Southampton,Arsenal,True,True,True
+3754047,Premier League,2015-11-29,Liverpool,Swansea City,True,True,True
+3754058,Premier League,2016-01-02,Leicester City,AFC Bournemouth,True,True,True
+3754245,Premier League,2015-10-17,West Bromwich Albion,Sunderland,True,True,True
+3754136,Premier League,2015-12-19,Newcastle United,Aston Villa,True,True,True
+3754037,Premier League,2016-04-30,Everton,AFC Bournemouth,True,True,True
+3754039,Premier League,2016-02-13,Crystal Palace,Watford,True,True,True
+3754041,Premier League,2016-05-15,Arsenal,Aston Villa,True,True,True
+3754042,Premier League,2016-05-15,West Bromwich Albion,Liverpool,True,True,True
+3754043,Premier League,2016-03-20,Tottenham Hotspur,AFC Bournemouth,True,True,True
+3754045,Premier League,2015-12-29,Leicester City,Manchester City,True,True,True
+3754048,Premier League,2016-04-13,Crystal Palace,Everton,True,True,True
+3754049,Premier League,2016-02-27,Leicester City,Norwich City,True,True,True
+3754050,Premier League,2016-03-01,Sunderland,Crystal Palace,True,True,True
+3754052,Premier League,2016-03-19,West Bromwich Albion,Norwich City,True,True,True
+3754053,Premier League,2016-03-13,Aston Villa,Tottenham Hotspur,True,True,True
+3754055,Premier League,2016-05-11,Liverpool,Chelsea,True,True,True
+3754226,Premier League,2015-12-30,Sunderland,Liverpool,True,True,True
+3754014,Premier League,2015-12-26,Stoke City,Manchester United,True,True,True
+3754091,Premier League,2015-10-24,Stoke City,Watford,True,True,True
+3754135,Premier League,2015-12-05,Stoke City,Manchester City,True,True,True
+3754293,Premier League,2015-11-07,Stoke City,Chelsea,True,True,True
+3754339,Premier League,2015-09-26,Stoke City,AFC Bournemouth,True,True,True
+3754146,Premier League,2015-09-19,Stoke City,Leicester City,True,True,True
+3754347,Premier League,2015-12-05,Manchester United,West Ham United,True,True,True
+3754255,Premier League,2015-12-13,Liverpool,West Bromwich Albion,True,True,True
+3754278,Premier League,2015-10-03,AFC Bournemouth,Watford,True,True,True
+3753979,Premier League,2015-11-23,Crystal Palace,Sunderland,True,True,True
+3753972,Premier League,2015-11-21,Swansea City,AFC Bournemouth,True,True,True
+3753978,Premier League,2015-09-26,Southampton,Swansea City,True,True,True
+3753974,Premier League,2015-12-26,Newcastle United,Everton,True,True,True
+3753993,Premier League,2015-08-15,Sunderland,Norwich City,True,True,True
+3754015,Premier League,2015-10-25,Manchester United,Manchester City,True,True,True
+3754038,Premier League,2015-11-29,Norwich City,Arsenal,True,True,True
+3754001,Premier League,2015-09-26,Newcastle United,Chelsea,True,True,True
+3754007,Premier League,2015-08-29,Stoke City,West Bromwich Albion,True,True,True
+3754008,Premier League,2015-09-26,Manchester United,Sunderland,True,True,True
+3754029,Premier League,2015-11-02,Tottenham Hotspur,Aston Villa,True,True,True
+3753995,Premier League,2015-10-03,Chelsea,Southampton,True,True,True
+3753999,Premier League,2015-10-17,Watford,Arsenal,True,True,True
+3754017,Premier League,2015-10-24,Aston Villa,Swansea City,True,True,True
+3754006,Premier League,2015-10-31,West Bromwich Albion,Leicester City,True,True,True
+3754023,Premier League,2015-08-29,AFC Bournemouth,Leicester City,True,True,True
+3753984,Premier League,2015-08-29,Liverpool,West Ham United,True,True,True
+3754011,Premier League,2015-09-20,Southampton,Manchester United,True,True,True
+3754010,Premier League,2015-09-19,Newcastle United,Watford,True,True,True
+3754028,Premier League,2015-11-28,Manchester City,Southampton,True,True,True
+3753996,Premier League,2015-11-21,Chelsea,Norwich City,True,True,True
+3754025,Premier League,2015-12-19,Chelsea,Sunderland,True,True,True
+3754068,Premier League,2015-09-19,Aston Villa,West Bromwich Albion,True,True,True
+3754056,Premier League,2015-12-28,Everton,Stoke City,True,True,True
+3754040,Premier League,2015-09-20,Liverpool,Norwich City,True,True,True
+3754074,Premier League,2015-10-04,Swansea City,Tottenham Hotspur,True,True,True
+3754076,Premier League,2015-10-03,Sunderland,West Ham United,True,True,True
+3754067,Premier League,2015-10-17,Crystal Palace,West Ham United,True,True,True
+3754079,Premier League,2015-10-03,Manchester City,Newcastle United,True,True,True
+3754090,Premier League,2015-10-31,Newcastle United,Stoke City,True,True,True
+3754083,Premier League,2015-08-29,Chelsea,Crystal Palace,True,True,True
+3754077,Premier League,2015-09-19,Manchester City,West Ham United,True,True,True
+3754060,Premier League,2015-10-04,Everton,Liverpool,True,True,True
+3754073,Premier League,2015-12-05,Chelsea,AFC Bournemouth,True,True,True
+3754085,Premier League,2015-12-05,Swansea City,Leicester City,True,True,True
+3754051,Premier League,2015-12-20,Watford,Liverpool,True,True,True
+3754093,Premier League,2015-11-29,Tottenham Hotspur,Chelsea,True,True,True
+3754046,Premier League,2015-12-07,Everton,Crystal Palace,True,True,True
+3754072,Premier League,2015-12-12,Sunderland,Watford,True,True,True
+3754082,Premier League,2015-11-01,Everton,Sunderland,True,True,True
+3754106,Premier League,2015-09-13,Leicester City,Aston Villa,True,True,True
+3754099,Premier League,2015-10-03,Crystal Palace,West Bromwich Albion,True,True,True
+3754098,Premier League,2015-10-31,Chelsea,Liverpool,True,True,True
+3754057,Premier League,2015-12-26,Tottenham Hotspur,Norwich City,True,True,True
+3754112,Premier League,2015-08-09,Newcastle United,Southampton,True,True,True
+3754104,Premier League,2015-08-22,Norwich City,Stoke City,True,True,True
+3754054,Premier League,2015-12-26,Manchester City,Sunderland,True,True,True
+3754113,Premier League,2015-12-05,Southampton,Aston Villa,True,True,True
+3754107,Premier League,2015-08-14,Aston Villa,Manchester United,True,True,True
+3754105,Premier League,2015-09-28,West Bromwich Albion,Everton,True,True,True
+3754097,Premier League,2015-08-08,Manchester United,Tottenham Hotspur,True,True,True
+3754102,Premier League,2015-10-18,Newcastle United,Norwich City,True,True,True
+3754115,Premier League,2015-10-17,Chelsea,Aston Villa,True,True,True
+3754148,Premier League,2015-09-13,Sunderland,Tottenham Hotspur,True,True,True
+3754169,Premier League,2015-09-19,AFC Bournemouth,Sunderland,True,True,True
+3754174,Premier League,2015-09-26,Leicester City,Arsenal,True,True,True
+3754185,Premier League,2015-11-21,Watford,Manchester United,True,True,True
+3754162,Premier League,2015-12-12,AFC Bournemouth,Manchester United,True,True,True
+3754096,Premier League,2015-12-12,West Ham United,Stoke City,True,True,True
+3754171,Premier League,2015-10-04,Arsenal,Manchester United,True,True,True
+3754119,Premier League,2015-10-25,Sunderland,Newcastle United,True,True,True
+3754126,Premier League,2015-10-24,Arsenal,Everton,True,True,True
+3754133,Premier League,2015-10-24,Norwich City,West Bromwich Albion,True,True,True
+3754167,Premier League,2015-10-31,Manchester City,Norwich City,True,True,True
+3754145,Premier League,2015-08-10,West Bromwich Albion,Manchester City,True,True,True
+3754153,Premier League,2015-12-19,Stoke City,Crystal Palace,True,True,True
+3754143,Premier League,2015-12-06,Newcastle United,Liverpool,True,True,True
+3754186,Premier League,2015-11-28,Leicester City,Manchester United,True,True,True
+3754130,Premier League,2015-12-28,Norwich City,Aston Villa,True,True,True
+3754188,Premier League,2015-12-19,Southampton,Tottenham Hotspur,True,True,True
+3754178,Premier League,2015-11-28,Aston Villa,Watford,True,True,True
+3754157,Premier League,2015-11-28,AFC Bournemouth,Everton,True,True,True
+3754166,Premier League,2015-12-19,Everton,Leicester City,True,True,True
+3754211,Premier League,2015-11-21,Newcastle United,Leicester City,True,True,True
+3754150,Premier League,2015-11-28,Sunderland,Stoke City,True,True,True
+3754218,Premier League,2015-12-12,Crystal Palace,Southampton,True,True,True
+3754205,Premier League,2015-08-29,Newcastle United,Arsenal,True,True,True
+3754221,Premier League,2015-08-30,Swansea City,Manchester United,True,True,True
+3754198,Premier League,2015-10-17,Tottenham Hotspur,Liverpool,True,True,True
+3754193,Premier League,2015-10-17,Manchester City,AFC Bournemouth,True,True,True
+3754222,Premier League,2015-09-20,Tottenham Hotspur,Crystal Palace,True,True,True
+3754213,Premier League,2015-09-12,Watford,Swansea City,True,True,True
+3754212,Premier League,2015-09-26,Liverpool,Aston Villa,True,True,True
+3754223,Premier League,2015-10-31,Crystal Palace,Manchester United,True,True,True
+3754197,Premier League,2015-09-26,Tottenham Hotspur,Manchester City,True,True,True
+3754208,Premier League,2015-11-21,Manchester City,Liverpool,True,True,True
+3754204,Premier League,2015-08-29,Aston Villa,Sunderland,True,True,True
+3754194,Premier League,2015-11-07,West Ham United,Everton,True,True,True
+3754219,Premier League,2015-12-19,West Bromwich Albion,AFC Bournemouth,True,True,True
+3754254,Premier League,2015-08-22,Manchester United,Newcastle United,True,True,True
+3754230,Premier League,2015-10-25,Liverpool,Southampton,True,True,True
+3754285,Premier League,2015-12-26,Aston Villa,West Ham United,True,True,True
+3754233,Premier League,2015-08-23,Everton,Manchester City,True,True,True
+3754270,Premier League,2015-08-15,Tottenham Hotspur,Stoke City,True,True,True
+3754237,Premier League,2015-08-08,Leicester City,Sunderland,True,True,True
+3754257,Premier League,2015-09-12,Crystal Palace,Manchester City,True,True,True
+3754266,Premier League,2015-09-27,Watford,Crystal Palace,True,True,True
+3754256,Premier League,2015-10-17,Everton,Manchester United,True,True,True
+3754288,Premier League,2015-10-24,West Ham United,Chelsea,True,True,True
+3754238,Premier League,2015-11-07,AFC Bournemouth,Newcastle United,True,True,True
+3754269,Premier League,2015-10-19,Swansea City,Stoke City,True,True,True
+3754234,Premier League,2015-10-25,AFC Bournemouth,Tottenham Hotspur,True,True,True
+3754246,Premier League,2015-08-29,Manchester City,Watford,True,True,True
+3754273,Premier League,2015-10-31,Watford,West Ham United,True,True,True
+3754263,Premier League,2015-10-24,Leicester City,Crystal Palace,True,True,True
+3754268,Premier League,2015-08-29,Tottenham Hotspur,Everton,True,True,True
+3754286,Premier League,2015-12-05,Watford,Norwich City,True,True,True
+3754291,Premier League,2015-12-28,Watford,Tottenham Hotspur,True,True,True
+3754283,Premier League,2015-11-21,Everton,Aston Villa,True,True,True
+3754235,Premier League,2015-11-29,West Ham United,West Bromwich Albion,True,True,True
+3754279,Premier League,2015-12-26,Swansea City,West Bromwich Albion,True,True,True
+3754276,Premier League,2015-12-13,Tottenham Hotspur,Newcastle United,True,True,True
+3754287,Premier League,2015-12-26,Chelsea,Watford,True,True,True
+3754259,Premier League,2015-12-20,Swansea City,West Ham United,True,True,True
+3754335,Premier League,2015-10-03,Norwich City,Leicester City,True,True,True
+3754298,Premier League,2015-09-19,Swansea City,Everton,True,True,True
+3754315,Premier League,2015-09-12,Norwich City,AFC Bournemouth,True,True,True
+3754330,Premier League,2015-10-03,Aston Villa,Stoke City,True,True,True
+3754337,Premier League,2015-08-30,Southampton,Norwich City,True,True,True
+3754297,Premier League,2015-11-07,Manchester United,West Bromwich Albion,True,True,True
+3754301,Premier League,2015-11-21,West Bromwich Albion,Arsenal,True,True,True
+3754323,Premier League,2015-09-26,West Ham United,Norwich City,True,True,True
+3754304,Premier League,2015-11-28,Crystal Palace,Newcastle United,True,True,True
+3754311,Premier League,2015-11-07,Norwich City,Swansea City,True,True,True
+3754328,Premier League,2015-12-12,Manchester City,Swansea City,True,True,True
+3754325,Premier League,2015-09-12,West Bromwich Albion,Southampton,True,True,True
+3754329,Premier League,2015-09-14,West Ham United,Newcastle United,True,True,True
+3754302,Premier League,2015-10-17,Southampton,Leicester City,True,True,True
+3754013,Premier League,2015-12-14,Leicester City,Chelsea,True,True,True
+3754044,Premier League,2015-12-19,Manchester United,Norwich City,True,True,True
+3754351,Premier League,2015-11-08,Liverpool,Crystal Palace,True,True,True
+3754343,Premier League,2015-12-26,Liverpool,Leicester City,True,True,True
+3754109,Premier League,2015-11-22,Tottenham Hotspur,West Ham United,True,True,True
+3754182,Premier League,2015-12-12,Norwich City,Everton,True,True,True
+3754240,Premier League,2015-09-12,Arsenal,Stoke City,True,True,True
+3754336,Premier League,2015-09-12,Everton,Chelsea,True,True,True
+3754247,Premier League,2015-11-21,Southampton,Stoke City,True,True,True
+3754156,Premier League,2015-11-07,Leicester City,Watford,True,True,True
+3754265,Premier League,2015-11-08,Arsenal,Tottenham Hotspur,True,True,True
+3754000,Premier League,2015-11-07,Sunderland,Southampton,True,True,True
+3754003,Premier League,2015-09-12,Manchester United,Liverpool,True,True,True
+3754344,Premier League,2015-08-15,Swansea City,Newcastle United,True,True,True
+3754131,Premier League,2015-08-22,West Ham United,AFC Bournemouth,True,True,True
+3754300,Premier League,2015-08-08,Everton,Watford,True,True,True
+3754312,Premier League,2015-08-16,Crystal Palace,Arsenal,True,True,True
+3754138,Premier League,2015-08-08,Norwich City,Crystal Palace,True,True,True
+3754203,Premier League,2015-08-15,West Ham United,Leicester City,True,True,True
+3754190,Premier League,2015-08-22,Crystal Palace,Aston Villa,True,True,True
+3754066,Premier League,2015-08-16,Manchester City,Chelsea,True,True,True
+3754034,Premier League,2015-08-15,Southampton,Everton,True,True,True
+3753985,Premier League,2015-08-09,Stoke City,Liverpool,True,True,True
+3753987,Premier League,2015-08-22,Leicester City,Tottenham Hotspur,True,True,True
+3754189,Premier League,2015-08-23,Watford,Southampton,True,True,True
+3754180,Premier League,2015-08-22,Sunderland,Swansea City,True,True,True
+3754059,Premier League,2015-08-23,West Bromwich Albion,Chelsea,True,True,True
+3754064,Premier League,2016-03-20,Southampton,Liverpool,True,True,True
+3754065,Premier League,2016-01-13,Tottenham Hotspur,Leicester City,True,True,True
+3754173,Premier League,2015-12-28,Arsenal,AFC Bournemouth,True,True,True
+3754175,Premier League,2016-04-02,Sunderland,West Bromwich Albion,True,True,True
+3753973,Premier League,2016-03-19,Chelsea,West Ham United,True,True,True
+3753975,Premier League,2016-01-23,Sunderland,AFC Bournemouth,True,True,True
+3753976,Premier League,2016-03-02,Arsenal,Swansea City,True,True,True
+3753977,Premier League,2016-03-19,Watford,Stoke City,True,True,True
+3753980,Premier League,2016-03-19,Everton,Arsenal,True,True,True
+3753981,Premier League,2016-01-12,Aston Villa,Crystal Palace,True,True,True
+3753982,Premier League,2016-04-03,Leicester City,Southampton,True,True,True
+3753986,Premier League,2016-04-10,Liverpool,Stoke City,True,True,True
+3753988,Premier League,2016-03-12,AFC Bournemouth,Swansea City,True,True,True
+3753989,Premier League,2016-05-11,Sunderland,Everton,True,True,True
+3753990,Premier League,2016-04-24,Sunderland,Arsenal,True,True,True
+3753991,Premier League,2016-03-02,Liverpool,Manchester City,True,True,True
+3753992,Premier League,2016-05-08,Tottenham Hotspur,Southampton,True,True,True
+3753994,Premier League,2016-05-15,Southampton,Crystal Palace,True,True,True
+3753997,Premier League,2016-02-02,West Ham United,Aston Villa,True,True,True
+3753998,Premier League,2015-12-28,West Ham United,Southampton,True,True,True
+3754002,Premier League,2016-03-14,Leicester City,Newcastle United,True,True,True
+3754004,Premier League,2016-01-16,AFC Bournemouth,Norwich City,True,True,True
+3754005,Premier League,2016-03-02,Stoke City,Newcastle United,True,True,True
+3754009,Premier League,2016-04-17,Arsenal,Crystal Palace,True,True,True
+3754012,Premier League,2016-02-27,Southampton,Chelsea,True,True,True
+3754016,Premier League,2016-04-09,Southampton,Newcastle United,True,True,True
+3754018,Premier League,2016-05-01,Swansea City,Liverpool,True,True,True
+3754019,Premier League,2015-12-28,Manchester United,Chelsea,True,True,True
+3754021,Premier League,2016-01-12,AFC Bournemouth,West Ham United,True,True,True
+3754022,Premier League,2016-04-09,Crystal Palace,Norwich City,True,True,True
+3754024,Premier League,2016-04-16,Newcastle United,Swansea City,True,True,True
+3754026,Premier League,2016-05-07,Crystal Palace,Stoke City,True,True,True
+3754027,Premier League,2016-01-16,Tottenham Hotspur,Sunderland,True,True,True
+3754030,Premier League,2016-04-09,Watford,Everton,True,True,True
+3754031,Premier League,2016-02-13,Sunderland,Manchester United,True,True,True
+3754032,Premier League,2016-01-13,Stoke City,Norwich City,True,True,True
+3754033,Premier League,2016-05-07,Leicester City,Everton,True,True,True
+3754035,Premier League,2016-04-09,Manchester City,West Bromwich Albion,True,True,True
+3754036,Premier League,2016-01-02,Sunderland,Aston Villa,True,True,True
+3754061,Premier League,2016-03-05,Chelsea,Stoke City,True,True,True
+3754062,Premier League,2016-01-13,Chelsea,West Bromwich Albion,True,True,True
+3754063,Premier League,2016-04-30,Watford,Aston Villa,True,True,True
+3754069,Premier League,2016-01-02,Arsenal,Newcastle United,True,True,True
+3754070,Premier League,2016-05-07,Aston Villa,Newcastle United,True,True,True
+3754071,Premier League,2016-01-13,Swansea City,Sunderland,True,True,True
+3754075,Premier League,2016-04-02,Aston Villa,Chelsea,True,True,True
+3754080,Premier League,2016-02-06,Tottenham Hotspur,Watford,True,True,True
+3754081,Premier League,2016-03-06,West Bromwich Albion,Manchester United,True,True,True
+3754084,Premier League,2016-01-23,West Bromwich Albion,Aston Villa,True,True,True
+3754086,Premier League,2016-04-20,West Ham United,Watford,True,True,True
+3754087,Premier League,2016-04-02,Liverpool,Tottenham Hotspur,True,True,True
+3754088,Premier League,2016-01-12,Newcastle United,Manchester United,True,True,True
+3754089,Premier League,2016-02-02,Crystal Palace,AFC Bournemouth,True,True,True
+3754092,Premier League,2016-05-02,Chelsea,Tottenham Hotspur,True,True,True
+3754094,Premier League,2016-02-02,Manchester United,Stoke City,True,True,True
+3754095,Premier League,2016-02-02,Sunderland,Manchester City,True,True,True
+3754100,Premier League,2016-03-20,Newcastle United,Sunderland,True,True,True
+3754101,Premier League,2016-01-02,Norwich City,Southampton,True,True,True
+3754103,Premier League,2016-02-03,Watford,Chelsea,True,True,True
+3754108,Premier League,2016-05-07,Sunderland,Chelsea,True,True,True
+3754110,Premier League,2016-01-23,West Ham United,Manchester City,True,True,True
+3754111,Premier League,2016-01-24,Arsenal,Chelsea,True,True,True
+3754114,Premier League,2016-01-03,Crystal Palace,Chelsea,True,True,True
+3754116,Premier League,2016-04-09,Swansea City,Chelsea,True,True,True
+3754118,Premier League,2016-04-02,Arsenal,Watford,True,True,True
+3754120,Premier League,2016-02-06,Southampton,West Ham United,True,True,True
+3754121,Premier League,2016-02-27,Watford,AFC Bournemouth,True,True,True
+3754122,Premier League,2016-01-02,West Bromwich Albion,Stoke City,True,True,True
+3754123,Premier League,2016-05-15,Everton,Norwich City,True,True,True
+3754124,Premier League,2016-03-20,Manchester City,Manchester United,True,True,True
+3754125,Premier League,2016-01-16,Chelsea,Everton,True,True,True
+3754127,Premier League,2016-02-06,Stoke City,Everton,True,True,True
+3754132,Premier League,2016-04-30,Stoke City,Sunderland,True,True,True
+3754134,Premier League,2016-05-10,West Ham United,Manchester United,True,True,True
+3754137,Premier League,2016-04-16,Everton,Southampton,True,True,True
+3754139,Premier League,2016-02-13,Swansea City,Southampton,True,True,True
+3754140,Premier League,2016-01-03,Everton,Tottenham Hotspur,True,True,True
+3754142,Premier League,2016-01-13,Manchester City,Everton,True,True,True
+3754144,Premier League,2016-04-02,AFC Bournemouth,Manchester City,True,True,True
+3754147,Premier League,2016-02-14,Manchester City,Tottenham Hotspur,True,True,True
+3754149,Premier League,2016-05-15,Swansea City,Manchester City,True,True,True
+3754151,Premier League,2016-03-05,Swansea City,Norwich City,True,True,True
+3754152,Premier League,2016-04-10,Sunderland,Leicester City,True,True,True
+3754154,Premier League,2016-04-23,Liverpool,Newcastle United,True,True,True
+3754155,Premier League,2016-04-16,West Bromwich Albion,Watford,True,True,True
+3754158,Premier League,2016-05-07,West Ham United,Swansea City,True,True,True
+3754159,Premier League,2016-05-17,Manchester United,AFC Bournemouth,True,True,True
+3754161,Premier League,2016-01-18,Swansea City,Watford,True,True,True
+3754163,Premier League,2016-01-24,Everton,Swansea City,True,True,True
+3754164,Premier League,2016-03-05,Southampton,Sunderland,True,True,True
+3754165,Premier League,2016-05-01,Manchester United,Leicester City,True,True,True
+3754168,Premier League,2016-01-16,Southampton,West Bromwich Albion,True,True,True
+3754170,Premier League,2016-04-30,Newcastle United,Crystal Palace,True,True,True
+3754172,Premier League,2016-04-16,Norwich City,Sunderland,True,True,True
+3754176,Premier League,2016-04-02,West Ham United,Crystal Palace,True,True,True
+3754177,Premier League,2016-03-05,Newcastle United,AFC Bournemouth,True,True,True
+3754179,Premier League,2016-01-23,Crystal Palace,Tottenham Hotspur,True,True,True
+3754181,Premier League,2016-03-19,Crystal Palace,Leicester City,True,True,True
+3754183,Premier League,2016-01-13,Southampton,Watford,True,True,True
+3754184,Premier League,2016-04-30,Arsenal,Norwich City,True,True,True
+3754187,Premier League,2016-04-18,Stoke City,Tottenham Hotspur,True,True,True
+3754191,Premier League,2015-11-01,Southampton,AFC Bournemouth,True,True,True
+3754192,Premier League,2016-04-30,West Bromwich Albion,West Ham United,True,True,True
+3754195,Premier League,2015-12-28,West Bromwich Albion,Newcastle United,True,True,True
+3754196,Premier League,2016-03-12,Stoke City,Southampton,True,True,True
+3754199,Premier League,2016-05-15,Stoke City,West Ham United,True,True,True
+3754200,Premier League,2016-01-23,Manchester United,Southampton,True,True,True
+3754201,Premier League,2016-02-02,Arsenal,Southampton,True,True,True
+3754202,Premier League,2016-01-17,Stoke City,Arsenal,True,True,True
+3754206,Premier League,2016-04-19,Newcastle United,Manchester City,True,True,True
+3754207,Premier League,2016-05-11,Norwich City,Watford,True,True,True
+3754209,Premier League,2016-04-10,Tottenham Hotspur,Manchester United,True,True,True
+3754210,Premier League,2016-05-07,Norwich City,Manchester United,True,True,True
+3754214,Premier League,2016-02-14,Aston Villa,Liverpool,True,True,True
+3754215,Premier League,2015-12-05,West Bromwich Albion,Tottenham Hotspur,True,True,True
+3754216,Premier League,2016-04-17,AFC Bournemouth,Liverpool,True,True,True
+3754220,Premier League,2016-03-06,Crystal Palace,Liverpool,True,True,True
+3754224,Premier League,2016-03-19,Swansea City,Aston Villa,True,True,True
+3754225,Premier League,2016-05-07,AFC Bournemouth,West Bromwich Albion,True,True,True
+3754227,Premier League,2016-04-17,Leicester City,West Ham United,True,True,True
+3754228,Premier League,2016-04-24,Leicester City,Swansea City,True,True,True
+3754229,Premier League,2016-05-15,Chelsea,Leicester City,True,True,True
+3754231,Premier League,2016-03-01,Leicester City,West Bromwich Albion,True,True,True
+3754232,Premier League,2016-03-02,Manchester United,Watford,True,True,True
+3754236,Premier League,2016-02-27,West Bromwich Albion,Crystal Palace,True,True,True
+3754239,Premier League,2016-02-28,Manchester United,Arsenal,True,True,True
+3754241,Premier League,2016-04-09,West Ham United,Arsenal,True,True,True
+3754242,Premier League,2016-04-23,AFC Bournemouth,Chelsea,True,True,True
+3754243,Premier League,2016-04-02,Norwich City,Newcastle United,True,True,True
+3754244,Premier League,2016-02-13,Norwich City,West Ham United,True,True,True
+3754249,Premier League,2016-03-05,Manchester City,Aston Villa,True,True,True
+3754250,Premier League,2016-01-16,Aston Villa,Leicester City,True,True,True
+3754251,Premier League,2016-01-02,West Ham United,Liverpool,True,True,True
+3754252,Premier League,2016-02-03,Everton,Newcastle United,True,True,True
+3754253,Premier League,2016-02-07,AFC Bournemouth,Arsenal,True,True,True
+3754260,Premier League,2016-01-16,Manchester City,Crystal Palace,True,True,True
+3754261,Premier League,2016-02-14,Arsenal,Leicester City,True,True,True
+3754262,Premier League,2016-04-09,Aston Villa,AFC Bournemouth,True,True,True
+3754264,Premier League,2016-02-13,Chelsea,Newcastle United,True,True,True
+3754295,Premier League,2016-04-16,Manchester United,Aston Villa,True,True,True
+3754271,Premier League,2016-01-23,Watford,Newcastle United,True,True,True
+3754272,Premier League,2016-04-02,Stoke City,Swansea City,True,True,True
+3754274,Premier League,2016-02-13,AFC Bournemouth,Stoke City,True,True,True
+3754275,Premier League,2016-02-02,Leicester City,Liverpool,True,True,True
+3754277,Premier League,2016-03-05,Everton,West Ham United,True,True,True
+3754280,Premier League,2016-03-01,Norwich City,Chelsea,True,True,True
+3754281,Premier League,2016-02-07,Chelsea,Manchester United,True,True,True
+3754282,Premier League,2016-04-23,Aston Villa,Southampton,True,True,True
+3754284,Premier League,2016-04-21,Arsenal,West Bromwich Albion,True,True,True
+3754289,Premier League,2016-03-05,Watford,Leicester City,True,True,True
+3754290,Premier League,2016-02-06,Manchester City,Leicester City,True,True,True
+3754292,Premier League,2016-02-06,Newcastle United,West Bromwich Albion,True,True,True
+3754294,Premier League,2016-04-20,Liverpool,Everton,True,True,True
+3754248,Premier League,2015-12-26,AFC Bournemouth,Crystal Palace,True,True,True
+3754299,Premier League,2016-04-03,Manchester United,Everton,True,True,True
+3754303,Premier League,2016-02-06,Swansea City,Crystal Palace,True,True,True
+3754305,Premier League,2016-01-13,Liverpool,Arsenal,True,True,True
+3754306,Premier League,2016-02-06,Aston Villa,Norwich City,True,True,True
+3754307,Premier League,2016-04-23,Manchester City,Stoke City,True,True,True
+3754308,Premier League,2016-05-15,Watford,Sunderland,True,True,True
+3754310,Premier League,2016-04-20,Manchester United,Crystal Palace,True,True,True
+3754313,Premier League,2016-03-12,Norwich City,Manchester City,True,True,True
+3754314,Premier League,2016-05-08,Manchester City,Arsenal,True,True,True
+3754316,Premier League,2016-02-06,Liverpool,Sunderland,True,True,True
+3754317,Premier League,2016-02-02,Norwich City,Tottenham Hotspur,True,True,True
+3754318,Premier League,2016-03-05,Tottenham Hotspur,Arsenal,True,True,True
+3754319,Premier League,2016-01-02,Manchester United,Swansea City,True,True,True
+3754320,Premier League,2016-05-01,Southampton,Manchester City,True,True,True
+3754321,Premier League,2016-02-27,Stoke City,Aston Villa,True,True,True
+3754322,Premier League,2016-04-16,Chelsea,Manchester City,True,True,True
+3754324,Premier League,2016-02-28,Tottenham Hotspur,Swansea City,True,True,True
+3754326,Premier League,2015-12-28,Crystal Palace,Swansea City,True,True,True
+3754327,Premier League,2016-03-01,Aston Villa,Everton,True,True,True
+3754331,Premier League,2016-02-27,West Ham United,Sunderland,True,True,True
+3754332,Premier League,2016-04-25,Tottenham Hotspur,West Bromwich Albion,True,True,True
+3754333,Premier League,2016-05-15,Newcastle United,Tottenham Hotspur,True,True,True
+3754334,Premier League,2016-03-01,AFC Bournemouth,Southampton,True,True,True
+3754338,Premier League,2016-01-16,Newcastle United,West Ham United,True,True,True
+3754340,Premier League,2016-02-02,West Bromwich Albion,Swansea City,True,True,True
+3754341,Premier League,2016-01-23,Leicester City,Stoke City,True,True,True
+3754342,Premier League,2016-05-08,Liverpool,Watford,True,True,True
+3754345,Premier League,2016-01-17,Liverpool,Manchester United,True,True,True
+3754346,Premier League,2016-01-02,Watford,Manchester City,True,True,True
+3754348,Premier League,2016-01-23,Norwich City,Liverpool,True,True,True
+3754349,Premier League,2016-03-02,West Ham United,Tottenham Hotspur,True,True,True
+3754350,Premier League,2016-02-13,Everton,West Bromwich Albion,True,True,True
+3754258,Premier League,2015-11-08,Aston Villa,Manchester City,True,True,True
+3754020,Premier League,2015-08-17,Liverpool,AFC Bournemouth,True,True,True
+3754267,Premier League,2015-08-15,Watford,West Bromwich Albion,True,True,True
+3754141,Premier League,2015-08-09,Arsenal,West Ham United,True,True,True
+3754128,Premier League,2015-08-08,AFC Bournemouth,Aston Villa,True,True,True
+3754078,Premier League,2015-08-08,Chelsea,Swansea City,True,True,True
+3879608,Serie A,2015-11-07,Hellas Verona,Bologna,True,True,True
+3879551,Serie A,2015-09-27,Hellas Verona,Lazio,True,True,True
+3879575,Serie A,2015-10-18,Hellas Verona,Udinese,True,True,True
+3879542,Serie A,2015-09-23,Inter Milan,Hellas Verona,True,True,True
+3879600,Serie A,2015-11-01,Carpi,Hellas Verona,True,True,True
+3879557,Serie A,2015-10-03,Chievo,Hellas Verona,True,True,True
+3879819,Serie A,2016-04-16,Carpi,Genoa,True,True,True
+3878541,Serie A,2015-08-22,Hellas Verona,AS Roma,True,True,True
+3879664,Serie A,2015-12-20,Sampdoria,Palermo,True,True,True
+3879863,Serie A,2016-05-08,Atalanta,Udinese,True,True,True
+3879773,Serie A,2016-03-06,Frosinone,Udinese,True,True,True
+3879847,Serie A,2016-04-30,Udinese,Torino,True,True,True
+3879862,Serie A,2016-05-08,Torino,Napoli,True,True,True
+3879817,Serie A,2016-04-16,Inter Milan,Napoli,True,True,True
+3879825,Serie A,2016-04-17,Lazio,Empoli,True,True,True
+3879750,Serie A,2016-02-21,Atalanta,Fiorentina,True,True,True
+3879567,Serie A,2015-10-17,AS Roma,Empoli,True,True,True
+3879785,Serie A,2016-03-13,Lazio,Atalanta,True,True,True
+3879705,Serie A,2016-01-24,Sassuolo,Bologna,True,True,True
+3879628,Serie A,2015-11-28,AC Milan,Sampdoria,True,True,True
+3879665,Serie A,2015-12-20,Frosinone,AC Milan,True,True,True
+3879699,Serie A,2016-01-24,Sampdoria,Napoli,True,True,True
+3879703,Serie A,2016-01-24,Lazio,Chievo,True,True,True
+3879609,Serie A,2015-11-08,Napoli,Udinese,True,True,True
+3879653,Serie A,2015-12-13,Juventus,Fiorentina,True,True,True
+3879632,Serie A,2015-11-29,AS Roma,Atalanta,True,True,True
+3879663,Serie A,2015-12-20,Hellas Verona,Sassuolo,True,True,True
+3879645,Serie A,2015-12-06,Bologna,Napoli,True,True,True
+3879579,Serie A,2015-10-24,Palermo,Inter Milan,True,True,True
+3879566,Serie A,2015-10-04,Udinese,Genoa,True,True,True
+3879587,Serie A,2015-10-27,Bologna,Inter Milan,True,True,True
+3879556,Serie A,2015-09-28,Frosinone,Empoli,True,True,True
+3879585,Serie A,2015-10-25,AC Milan,Sassuolo,True,True,True
+3879582,Serie A,2015-10-25,Lazio,Torino,True,True,True
+3879564,Serie A,2015-10-04,Palermo,AS Roma,True,True,True
+3879562,Serie A,2015-10-04,AC Milan,Napoli,True,True,True
+3879837,Serie A,2016-04-23,Inter Milan,Udinese,True,True,True
+3879838,Serie A,2016-04-24,Sampdoria,Lazio,True,True,True
+3879839,Serie A,2016-04-24,Fiorentina,Juventus,True,True,True
+3879840,Serie A,2016-04-24,Bologna,Genoa,True,True,True
+3879836,Serie A,2016-04-21,AC Milan,Carpi,True,True,True
+3879833,Serie A,2016-04-20,Juventus,Lazio,True,True,True
+3879828,Serie A,2016-04-20,AS Roma,Torino,True,True,True
+3879832,Serie A,2016-04-20,Palermo,Atalanta,True,True,True
+3879830,Serie A,2016-04-20,Genoa,Inter Milan,True,True,True
+3879792,Serie A,2016-03-20,Sampdoria,Chievo,True,True,True
+3879795,Serie A,2016-03-20,Hellas Verona,Carpi,True,True,True
+3879794,Serie A,2016-03-20,Atalanta,Bologna,True,True,True
+3879788,Serie A,2016-03-19,Empoli,Palermo,True,True,True
+3879787,Serie A,2016-03-19,AS Roma,Inter Milan,True,True,True
+3879786,Serie A,2016-03-13,Palermo,Napoli,True,True,True
+3879784,Serie A,2016-03-13,Genoa,Torino,True,True,True
+3879783,Serie A,2016-03-13,Udinese,AS Roma,True,True,True
+3879782,Serie A,2016-03-13,Carpi,Frosinone,True,True,True
+3879781,Serie A,2016-03-13,Chievo,AC Milan,True,True,True
+3879780,Serie A,2016-03-13,Fiorentina,Hellas Verona,True,True,True
+3879779,Serie A,2016-03-12,Inter Milan,Bologna,True,True,True
+3879778,Serie A,2016-03-12,Empoli,Sampdoria,True,True,True
+3879777,Serie A,2016-03-11,Juventus,Sassuolo,True,True,True
+3879774,Serie A,2016-03-06,Inter Milan,Palermo,True,True,True
+3879776,Serie A,2016-03-06,Bologna,Carpi,True,True,True
+3879771,Serie A,2016-03-06,Sassuolo,AC Milan,True,True,True
+3879772,Serie A,2016-03-06,Torino,Lazio,True,True,True
+3879756,Serie A,2016-02-22,Napoli,AC Milan,True,True,True
+3879754,Serie A,2016-02-21,Torino,Carpi,True,True,True
+3879748,Serie A,2016-02-20,Hellas Verona,Chievo,True,True,True
+3879749,Serie A,2016-02-20,Inter Milan,Sampdoria,True,True,True
+3879747,Serie A,2016-02-19,Bologna,Juventus,True,True,True
+3879742,Serie A,2016-02-14,AC Milan,Genoa,True,True,True
+3879746,Serie A,2016-02-14,Fiorentina,Inter Milan,True,True,True
+3879744,Serie A,2016-02-14,Sampdoria,Atalanta,True,True,True
+3879745,Serie A,2016-02-14,Palermo,Torino,True,True,True
+3879743,Serie A,2016-02-14,Udinese,Bologna,True,True,True
+3879739,Serie A,2016-02-13,Juventus,Napoli,True,True,True
+3879741,Serie A,2016-02-13,Chievo,Sassuolo,True,True,True
+3879740,Serie A,2016-02-13,Empoli,Frosinone,True,True,True
+3879738,Serie A,2016-02-12,Carpi,AS Roma,True,True,True
+3879737,Serie A,2016-02-11,Lazio,Hellas Verona,True,True,True
+3879732,Serie A,2016-02-07,Torino,Chievo,True,True,True
+3879707,Serie A,2016-01-30,AS Roma,Frosinone,True,True,True
+3879702,Serie A,2016-01-24,Hellas Verona,Genoa,True,True,True
+3879704,Serie A,2016-01-24,Inter Milan,Carpi,True,True,True
+3879701,Serie A,2016-01-24,Juventus,AS Roma,True,True,True
+3879700,Serie A,2016-01-24,Palermo,Udinese,True,True,True
+3879706,Serie A,2016-01-24,Fiorentina,Torino,True,True,True
+3878559,Serie A,2015-08-30,Atalanta,Frosinone,True,True,True
+3879636,Serie A,2015-11-30,Sassuolo,Fiorentina,True,True,True
+3879627,Serie A,2015-11-28,Torino,Bologna,True,True,True
+3879626,Serie A,2015-11-22,Inter Milan,Frosinone,True,True,True
+3879625,Serie A,2015-11-22,Udinese,Sampdoria,True,True,True
+3879624,Serie A,2015-11-22,Lazio,Palermo,True,True,True
+3879623,Serie A,2015-11-22,Fiorentina,Empoli,True,True,True
+3879622,Serie A,2015-11-22,Carpi,Chievo,True,True,True
+3879621,Serie A,2015-11-22,Atalanta,Torino,True,True,True
+3879620,Serie A,2015-11-22,Hellas Verona,Napoli,True,True,True
+3878611,Serie A,2015-09-20,Chievo,Inter Milan,True,True,True
+3878610,Serie A,2015-09-20,Atalanta,Hellas Verona,True,True,True
+3878608,Serie A,2015-09-20,Bologna,Frosinone,True,True,True
+3878607,Serie A,2015-09-20,AS Roma,Sassuolo,True,True,True
+3878606,Serie A,2015-09-20,Torino,Sampdoria,True,True,True
+3878605,Serie A,2015-09-20,Carpi,Fiorentina,True,True,True
+3879876,Serie A,2016-05-15,Genoa,Atalanta,True,True,True
+3879875,Serie A,2016-05-15,Palermo,Hellas Verona,True,True,True
+3879874,Serie A,2016-05-15,Lazio,Fiorentina,True,True,True
+3879873,Serie A,2016-05-15,Empoli,Torino,True,True,True
+3879872,Serie A,2016-05-15,Chievo,Bologna,True,True,True
+3879871,Serie A,2016-05-15,Udinese,Carpi,True,True,True
+3879870,Serie A,2016-05-14,Juventus,Sampdoria,True,True,True
+3879869,Serie A,2016-05-14,AC Milan,AS Roma,True,True,True
+3879868,Serie A,2016-05-14,Sassuolo,Inter Milan,True,True,True
+3879867,Serie A,2016-05-14,Napoli,Frosinone,True,True,True
+3879866,Serie A,2016-05-08,AS Roma,Chievo,True,True,True
+3879865,Serie A,2016-05-08,Sampdoria,Genoa,True,True,True
+3879864,Serie A,2016-05-08,Hellas Verona,Juventus,True,True,True
+3879861,Serie A,2016-05-08,Frosinone,Sassuolo,True,True,True
+3879860,Serie A,2016-05-08,Fiorentina,Palermo,True,True,True
+3879859,Serie A,2016-05-08,Carpi,Lazio,True,True,True
+3879858,Serie A,2016-05-07,Bologna,AC Milan,True,True,True
+3879857,Serie A,2016-05-07,Inter Milan,Empoli,True,True,True
+3879856,Serie A,2016-05-02,Genoa,AS Roma,True,True,True
+3879855,Serie A,2016-05-02,Napoli,Atalanta,True,True,True
+3879854,Serie A,2016-05-01,Sassuolo,Hellas Verona,True,True,True
+3879853,Serie A,2016-05-01,Lazio,Inter Milan,True,True,True
+3879852,Serie A,2016-05-01,Palermo,Sampdoria,True,True,True
+3879851,Serie A,2016-05-01,AC Milan,Frosinone,True,True,True
+3879850,Serie A,2016-05-01,Juventus,Carpi,True,True,True
+3879849,Serie A,2016-05-01,Empoli,Bologna,True,True,True
+3879848,Serie A,2016-04-30,Chievo,Fiorentina,True,True,True
+3879846,Serie A,2016-04-25,Hellas Verona,AC Milan,True,True,True
+3879845,Serie A,2016-04-25,AS Roma,Napoli,True,True,True
+3879844,Serie A,2016-04-25,Carpi,Empoli,True,True,True
+3879843,Serie A,2016-04-24,Torino,Sassuolo,True,True,True
+3879842,Serie A,2016-04-24,Atalanta,Chievo,True,True,True
+3879841,Serie A,2016-04-24,Frosinone,Palermo,True,True,True
+3879835,Serie A,2016-04-20,Chievo,Frosinone,True,True,True
+3879834,Serie A,2016-04-20,Udinese,Fiorentina,True,True,True
+3879831,Serie A,2016-04-20,Sassuolo,Sampdoria,True,True,True
+3879829,Serie A,2016-04-20,Empoli,Hellas Verona,True,True,True
+3879827,Serie A,2016-04-19,Napoli,Bologna,True,True,True
+3879826,Serie A,2016-04-17,Hellas Verona,Frosinone,True,True,True
+3879824,Serie A,2016-04-17,Sampdoria,AC Milan,True,True,True
+3879823,Serie A,2016-04-17,Atalanta,AS Roma,True,True,True
+3879822,Serie A,2016-04-17,Udinese,Chievo,True,True,True
+3879821,Serie A,2016-04-17,Fiorentina,Sassuolo,True,True,True
+3879820,Serie A,2016-04-17,Juventus,Palermo,True,True,True
+3879818,Serie A,2016-04-16,Bologna,Torino,True,True,True
+3879816,Serie A,2016-04-11,AS Roma,Bologna,True,True,True
+3879815,Serie A,2016-04-10,Torino,Atalanta,True,True,True
+3879814,Serie A,2016-04-10,Empoli,Fiorentina,True,True,True
+3879813,Serie A,2016-04-10,Sampdoria,Udinese,True,True,True
+3879812,Serie A,2016-04-10,Palermo,Lazio,True,True,True
+3879811,Serie A,2016-04-10,Napoli,Hellas Verona,True,True,True
+3879810,Serie A,2016-04-09,AC Milan,Juventus,True,True,True
+3879809,Serie A,2016-04-09,Sassuolo,Genoa,True,True,True
+3879808,Serie A,2016-04-09,Frosinone,Inter Milan,True,True,True
+3879807,Serie A,2016-04-09,Chievo,Carpi,True,True,True
+3879806,Serie A,2016-04-04,Bologna,Hellas Verona,True,True,True
+3879805,Serie A,2016-04-03,Atalanta,AC Milan,True,True,True
+3879804,Serie A,2016-04-03,Genoa,Frosinone,True,True,True
+3879803,Serie A,2016-04-03,Udinese,Napoli,True,True,True
+3879802,Serie A,2016-04-03,Chievo,Palermo,True,True,True
+3879801,Serie A,2016-04-03,Inter Milan,Torino,True,True,True
+3879800,Serie A,2016-04-03,Fiorentina,Sampdoria,True,True,True
+3879799,Serie A,2016-04-03,Lazio,AS Roma,True,True,True
+3879798,Serie A,2016-04-02,Juventus,Empoli,True,True,True
+3879797,Serie A,2016-04-02,Carpi,Sassuolo,True,True,True
+3879796,Serie A,2016-03-20,Napoli,Genoa,True,True,True
+3879793,Serie A,2016-03-20,Sassuolo,Udinese,True,True,True
+3879791,Serie A,2016-03-20,AC Milan,Lazio,True,True,True
+3879790,Serie A,2016-03-20,Torino,Juventus,True,True,True
+3879789,Serie A,2016-03-20,Frosinone,Fiorentina,True,True,True
+3879775,Serie A,2016-03-06,Genoa,Empoli,True,True,True
+3879770,Serie A,2016-03-06,Atalanta,Juventus,True,True,True
+3879769,Serie A,2016-03-05,Napoli,Chievo,True,True,True
+3879768,Serie A,2016-03-05,Hellas Verona,Sampdoria,True,True,True
+3879767,Serie A,2016-03-04,AS Roma,Fiorentina,True,True,True
+3879766,Serie A,2016-02-29,Lazio,Sassuolo,True,True,True
+3879765,Serie A,2016-02-29,Fiorentina,Napoli,True,True,True
+3879764,Serie A,2016-02-28,Chievo,Genoa,True,True,True
+3879763,Serie A,2016-02-28,Sampdoria,Frosinone,True,True,True
+3879762,Serie A,2016-02-28,Udinese,Hellas Verona,True,True,True
+3879761,Serie A,2016-02-28,Carpi,Atalanta,True,True,True
+3879760,Serie A,2016-02-28,Palermo,Bologna,True,True,True
+3879759,Serie A,2016-02-28,Juventus,Inter Milan,True,True,True
+3879758,Serie A,2016-02-27,AC Milan,Torino,True,True,True
+3879757,Serie A,2016-02-27,Empoli,AS Roma,True,True,True
+3879755,Serie A,2016-02-21,Frosinone,Lazio,True,True,True
+3879753,Serie A,2016-02-21,Sassuolo,Empoli,True,True,True
+3879752,Serie A,2016-02-21,Genoa,Udinese,True,True,True
+3879751,Serie A,2016-02-21,AS Roma,Palermo,True,True,True
+3879736,Serie A,2016-02-07,AS Roma,Sampdoria,True,True,True
+3879735,Serie A,2016-02-07,Atalanta,Empoli,True,True,True
+3879734,Serie A,2016-02-07,AC Milan,Udinese,True,True,True
+3879733,Serie A,2016-02-07,Frosinone,Juventus,True,True,True
+3879731,Serie A,2016-02-07,Napoli,Carpi,True,True,True
+3879730,Serie A,2016-02-07,Hellas Verona,Inter Milan,True,True,True
+3879729,Serie A,2016-02-07,Sassuolo,Palermo,True,True,True
+3879728,Serie A,2016-02-06,Bologna,Fiorentina,True,True,True
+3879727,Serie A,2016-02-06,Genoa,Lazio,True,True,True
+3879726,Serie A,2016-02-03,Juventus,Genoa,True,True,True
+3879725,Serie A,2016-02-03,Frosinone,Bologna,True,True,True
+3879724,Serie A,2016-02-03,Fiorentina,Carpi,True,True,True
+3879723,Serie A,2016-02-03,Inter Milan,Chievo,True,True,True
+3879722,Serie A,2016-02-03,Hellas Verona,Atalanta,True,True,True
+3879721,Serie A,2016-02-03,Palermo,AC Milan,True,True,True
+3879720,Serie A,2016-02-03,Lazio,Napoli,True,True,True
+3879719,Serie A,2016-02-03,Sampdoria,Torino,True,True,True
+3879718,Serie A,2016-02-03,Empoli,Udinese,True,True,True
+3879717,Serie A,2016-02-02,Sassuolo,AS Roma,True,True,True
+3879716,Serie A,2016-01-31,Genoa,Fiorentina,True,True,True
+3879715,Serie A,2016-01-31,Torino,Hellas Verona,True,True,True
+3879714,Serie A,2016-01-31,Napoli,Empoli,True,True,True
+3879713,Serie A,2016-01-31,Chievo,Juventus,True,True,True
+3879712,Serie A,2016-01-31,AC Milan,Inter Milan,True,True,True
+3879711,Serie A,2016-01-31,Udinese,Lazio,True,True,True
+3879710,Serie A,2016-01-31,Bologna,Sampdoria,True,True,True
+3879709,Serie A,2016-01-30,Carpi,Palermo,True,True,True
+3879708,Serie A,2016-01-30,Atalanta,Sassuolo,True,True,True
+3879698,Serie A,2016-01-23,Empoli,AC Milan,True,True,True
+3879697,Serie A,2016-01-23,Frosinone,Atalanta,True,True,True
+3879696,Serie A,2016-01-20,Sassuolo,Torino,True,True,True
+3879695,Serie A,2016-01-17,Genoa,Palermo,True,True,True
+3879694,Serie A,2016-01-17,Bologna,Lazio,True,True,True
+3879693,Serie A,2016-01-17,Udinese,Juventus,True,True,True
+3879692,Serie A,2016-01-17,Chievo,Empoli,True,True,True
+3879691,Serie A,2016-01-17,AS Roma,Hellas Verona,True,True,True
+3879690,Serie A,2016-01-17,AC Milan,Fiorentina,True,True,True
+3879689,Serie A,2016-01-17,Carpi,Sampdoria,True,True,True
+3879688,Serie A,2016-01-16,Atalanta,Inter Milan,True,True,True
+3879687,Serie A,2016-01-16,Torino,Frosinone,True,True,True
+3879686,Serie A,2016-01-16,Napoli,Sassuolo,True,True,True
+3879685,Serie A,2016-01-10,Atalanta,Genoa,True,True,True
+3879684,Serie A,2016-01-10,Sampdoria,Juventus,True,True,True
+3879683,Serie A,2016-01-10,Hellas Verona,Palermo,True,True,True
+3879682,Serie A,2016-01-10,Torino,Empoli,True,True,True
+3879681,Serie A,2016-01-10,Inter Milan,Sassuolo,True,True,True
+3879680,Serie A,2016-01-10,Bologna,Chievo,True,True,True
+3879679,Serie A,2016-01-10,Frosinone,Napoli,True,True,True
+3879678,Serie A,2016-01-09,Carpi,Udinese,True,True,True
+3879677,Serie A,2016-01-09,Fiorentina,Lazio,True,True,True
+3879676,Serie A,2016-01-09,AS Roma,AC Milan,True,True,True
+3879675,Serie A,2016-01-06,Lazio,Carpi,True,True,True
+3879674,Serie A,2016-01-06,AC Milan,Bologna,True,True,True
+3879673,Serie A,2016-01-06,Udinese,Atalanta,True,True,True
+3879672,Serie A,2016-01-06,Chievo,AS Roma,True,True,True
+3879671,Serie A,2016-01-06,Palermo,Fiorentina,True,True,True
+3879670,Serie A,2016-01-06,Juventus,Hellas Verona,True,True,True
+3879669,Serie A,2016-01-06,Napoli,Torino,True,True,True
+3879668,Serie A,2016-01-06,Empoli,Inter Milan,True,True,True
+3879667,Serie A,2016-01-06,Sassuolo,Frosinone,True,True,True
+3879666,Serie A,2016-01-05,Genoa,Sampdoria,True,True,True
+3879662,Serie A,2015-12-20,Fiorentina,Chievo,True,True,True
+3879661,Serie A,2015-12-20,Atalanta,Napoli,True,True,True
+3879660,Serie A,2015-12-20,Carpi,Juventus,True,True,True
+3879659,Serie A,2015-12-20,Inter Milan,Lazio,True,True,True
+3879658,Serie A,2015-12-20,Torino,Udinese,True,True,True
+3879657,Serie A,2015-12-20,AS Roma,Genoa,True,True,True
+3879656,Serie A,2015-12-19,Bologna,Empoli,True,True,True
+3879655,Serie A,2015-12-14,Lazio,Sampdoria,True,True,True
+3879654,Serie A,2015-12-13,Chievo,Atalanta,True,True,True
+3879652,Serie A,2015-12-13,AC Milan,Hellas Verona,True,True,True
+3879651,Serie A,2015-12-13,Napoli,AS Roma,True,True,True
+3879650,Serie A,2015-12-13,Empoli,Carpi,True,True,True
+3879649,Serie A,2015-12-12,Palermo,Frosinone,True,True,True
+3879648,Serie A,2015-12-12,Udinese,Inter Milan,True,True,True
+3879647,Serie A,2015-12-12,Genoa,Bologna,True,True,True
+3879646,Serie A,2015-12-06,Fiorentina,Udinese,True,True,True
+3879644,Serie A,2015-12-06,Atalanta,Palermo,True,True,True
+3879643,Serie A,2015-12-06,Sampdoria,Sassuolo,True,True,True
+3879642,Serie A,2015-12-06,Carpi,AC Milan,True,True,True
+3879641,Serie A,2015-12-06,Hellas Verona,Empoli,True,True,True
+3879640,Serie A,2015-12-06,Frosinone,Chievo,True,True,True
+3879639,Serie A,2015-12-05,Torino,AS Roma,True,True,True
+3879638,Serie A,2015-12-05,Inter Milan,Genoa,True,True,True
+3879637,Serie A,2015-12-04,Lazio,Juventus,True,True,True
+3879635,Serie A,2015-11-30,Napoli,Inter Milan,True,True,True
+3879634,Serie A,2015-11-29,Genoa,Carpi,True,True,True
+3879633,Serie A,2015-11-29,Empoli,Lazio,True,True,True
+3879631,Serie A,2015-11-29,Chievo,Udinese,True,True,True
+3879630,Serie A,2015-11-29,Palermo,Juventus,True,True,True
+3879629,Serie A,2015-11-29,Frosinone,Hellas Verona,True,True,True
+3879619,Serie A,2015-11-22,Genoa,Sassuolo,True,True,True
+3879618,Serie A,2015-11-21,Juventus,AC Milan,True,True,True
+3879617,Serie A,2015-11-21,Bologna,AS Roma,True,True,True
+3879616,Serie A,2015-11-08,Sampdoria,Fiorentina,True,True,True
+3879615,Serie A,2015-11-08,Sassuolo,Carpi,True,True,True
+3879614,Serie A,2015-11-08,Torino,Inter Milan,True,True,True
+3879613,Serie A,2015-11-08,Empoli,Juventus,True,True,True
+3879612,Serie A,2015-11-08,Frosinone,Genoa,True,True,True
+3879611,Serie A,2015-11-08,Palermo,Chievo,True,True,True
+3879610,Serie A,2015-11-08,AS Roma,Lazio,True,True,True
+3879607,Serie A,2015-11-07,AC Milan,Atalanta,True,True,True
+3879606,Serie A,2015-11-02,Chievo,Sampdoria,True,True,True
+3879605,Serie A,2015-11-02,Palermo,Empoli,True,True,True
+3879604,Serie A,2015-11-01,Genoa,Napoli,True,True,True
+3879603,Serie A,2015-11-01,Udinese,Sassuolo,True,True,True
+3879602,Serie A,2015-11-01,Fiorentina,Frosinone,True,True,True
+3879601,Serie A,2015-11-01,Bologna,Atalanta,True,True,True
+3879599,Serie A,2015-11-01,Lazio,AC Milan,True,True,True
+3879598,Serie A,2015-10-31,Inter Milan,AS Roma,True,True,True
+3879597,Serie A,2015-10-31,Juventus,Torino,True,True,True
+3879596,Serie A,2015-10-29,Sampdoria,Empoli,True,True,True
+3879595,Serie A,2015-10-28,Hellas Verona,Fiorentina,True,True,True
+3879594,Serie A,2015-10-28,AC Milan,Chievo,True,True,True
+3879593,Serie A,2015-10-28,Napoli,Palermo,True,True,True
+3879592,Serie A,2015-10-28,AS Roma,Udinese,True,True,True
+3879591,Serie A,2015-10-28,Sassuolo,Juventus,True,True,True
+3879590,Serie A,2015-10-28,Torino,Genoa,True,True,True
+3879589,Serie A,2015-10-28,Frosinone,Carpi,True,True,True
+3879588,Serie A,2015-10-28,Atalanta,Lazio,True,True,True
+3879586,Serie A,2015-10-25,Sampdoria,Hellas Verona,True,True,True
+3879584,Serie A,2015-10-25,Udinese,Frosinone,True,True,True
+3879583,Serie A,2015-10-25,Fiorentina,AS Roma,True,True,True
+3879581,Serie A,2015-10-25,Chievo,Napoli,True,True,True
+3879580,Serie A,2015-10-25,Juventus,Atalanta,True,True,True
+3879578,Serie A,2015-10-24,Carpi,Bologna,True,True,True
+3879577,Serie A,2015-10-24,Empoli,Genoa,True,True,True
+3879576,Serie A,2015-10-18,Frosinone,Sampdoria,True,True,True
+3879574,Serie A,2015-10-18,Inter Milan,Juventus,True,True,True
+3879573,Serie A,2015-10-18,Sassuolo,Lazio,True,True,True
+3879572,Serie A,2015-10-18,Napoli,Fiorentina,True,True,True
+3879571,Serie A,2015-10-18,Atalanta,Carpi,True,True,True
+3879570,Serie A,2015-10-18,Genoa,Chievo,True,True,True
+3879569,Serie A,2015-10-18,Bologna,Palermo,True,True,True
+3879568,Serie A,2015-10-17,Torino,AC Milan,True,True,True
+3879565,Serie A,2015-10-04,Sampdoria,Inter Milan,True,True,True
+3879563,Serie A,2015-10-04,Empoli,Sassuolo,True,True,True
+3879561,Serie A,2015-10-04,Fiorentina,Atalanta,True,True,True
+3879560,Serie A,2015-10-04,Lazio,Frosinone,True,True,True
+3879559,Serie A,2015-10-04,Juventus,Bologna,True,True,True
+3879558,Serie A,2015-10-03,Carpi,Torino,True,True,True
+3879555,Serie A,2015-09-28,Atalanta,Sampdoria,True,True,True
+3879554,Serie A,2015-09-27,Torino,Palermo,True,True,True
+3879553,Serie A,2015-09-27,Sassuolo,Chievo,True,True,True
+3879552,Serie A,2015-09-27,Bologna,Udinese,True,True,True
+3879550,Serie A,2015-09-27,Inter Milan,Fiorentina,True,True,True
+3879549,Serie A,2015-09-27,Genoa,AC Milan,True,True,True
+3879548,Serie A,2015-09-26,Napoli,Juventus,True,True,True
+3879547,Serie A,2015-09-26,AS Roma,Carpi,True,True,True
+3879546,Serie A,2015-09-24,Empoli,Atalanta,True,True,True
+3879545,Serie A,2015-09-23,Sampdoria,AS Roma,True,True,True
+3879544,Serie A,2015-09-23,Palermo,Sassuolo,True,True,True
+3879543,Serie A,2015-09-23,Juventus,Frosinone,True,True,True
+3879541,Serie A,2015-09-23,Fiorentina,Bologna,True,True,True
+3879540,Serie A,2015-09-23,Chievo,Torino,True,True,True
+3879539,Serie A,2015-09-23,Carpi,Napoli,True,True,True
+3879538,Serie A,2015-09-23,Lazio,Genoa,True,True,True
+3879537,Serie A,2015-09-22,Udinese,AC Milan,True,True,True
+3878609,Serie A,2015-09-20,Genoa,Juventus,True,True,True
+3878604,Serie A,2015-09-20,Napoli,Lazio,True,True,True
+3878603,Serie A,2015-09-19,Udinese,Empoli,True,True,True
+3878602,Serie A,2015-09-19,AC Milan,Palermo,True,True,True
+3878601,Serie A,2015-09-14,Sampdoria,Bologna,True,True,True
+3878600,Serie A,2015-09-13,Inter Milan,AC Milan,True,True,True
+3878599,Serie A,2015-09-13,Sassuolo,Atalanta,True,True,True
+3878598,Serie A,2015-09-13,Palermo,Carpi,True,True,True
+3878597,Serie A,2015-09-13,Empoli,Napoli,True,True,True
+3878596,Serie A,2015-09-13,Hellas Verona,Torino,True,True,True
+3878595,Serie A,2015-09-13,Lazio,Udinese,True,True,True
+3878594,Serie A,2015-09-12,Juventus,Chievo,True,True,True
+3878593,Serie A,2015-09-12,Frosinone,AS Roma,True,True,True
+3878592,Serie A,2015-09-12,Fiorentina,Genoa,True,True,True
+3878558,Serie A,2015-08-30,Napoli,Sampdoria,True,True,True
+3878557,Serie A,2015-08-30,Udinese,Palermo,True,True,True
+3878556,Serie A,2015-08-30,Torino,Fiorentina,True,True,True
+3878555,Serie A,2015-08-30,AS Roma,Juventus,True,True,True
+3878554,Serie A,2015-08-30,Genoa,Hellas Verona,True,True,True
+3878553,Serie A,2015-08-30,Chievo,Lazio,True,True,True
+3878552,Serie A,2015-08-30,Carpi,Inter Milan,True,True,True
+3878551,Serie A,2015-08-29,AC Milan,Empoli,True,True,True
+3878550,Serie A,2015-08-29,Bologna,Sassuolo,True,True,True
+3878549,Serie A,2015-08-23,Empoli,Chievo,True,True,True
+3878548,Serie A,2015-08-23,Juventus,Udinese,True,True,True
+3878547,Serie A,2015-08-23,Frosinone,Torino,True,True,True
+3878546,Serie A,2015-08-23,Sassuolo,Napoli,True,True,True
+3878545,Serie A,2015-08-23,Sampdoria,Carpi,True,True,True
+3878544,Serie A,2015-08-23,Palermo,Genoa,True,True,True
+3878543,Serie A,2015-08-23,Inter Milan,Atalanta,True,True,True
+3878542,Serie A,2015-08-23,Fiorentina,AC Milan,True,True,True
+3878540,Serie A,2015-08-22,Lazio,Bologna,True,True,True
